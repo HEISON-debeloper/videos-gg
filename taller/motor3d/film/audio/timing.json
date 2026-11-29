@@ -1,0 +1,246 @@
+{
+ "s00": {
+  "dur": 20.08,
+  "marks": {
+   "x": 11.2,
+   "y": 12.96
+  },
+  "ratio": 0.971,
+  "asr": "Este es el motor de la Victory Nitro 151R. Un monocilíndrico de 4 tiempos, con eje de levas en la culata, caja de 5 cambios y arranque eléctrico. Así trabaja por dentro. En este video lo vamos a desarmar por completo y después lo vamos a armar de nuevo, paso a paso y con sus aprietes.",
+  "first": 0.0
+ },
+ "s01": {
+  "dur": 19.36,
+  "marks": {
+   "a": 5.04,
+   "b": 7.84,
+   "c": 14.0
+  },
+  "ratio": 0.973,
+  "asr": "Antes de soltar el primer tornillo, drena el aceite y lava el motor por fuera. Quita los dos tapones de la cubierta de la volante y gira el cigüeñal hasta el punto muerto superior de compresión, con la T de la volante en su marca. Y ten a la mano bandejas marcadas. Cada tornillo de donde salió.",
+  "first": 0.0
+ },
+ "s10": {
+  "dur": 24.48,
+  "marks": {
+   "a": 5.04,
+   "b": 10.0,
+   "c": 14.88
+  },
+  "ratio": 0.968,
+  "asr": "Para cerrar, las caras deben estar limpias y los dos pines guía en su sitio. La carcasa derecha, con sus rodamientos, entra derecha y sin forzarla. Los tornillos se aprietan en cruz y en dos pasadas, a 10 Nm. Antes de seguir, comprueba que todo gira libre y que entran los cambios. Después van el tapón de drenaje, a 20 Nm, y el sensor de cambios.",
+  "first": 0.0
+ },
+ "s02": {
+  "dur": 15.2,
+  "marks": {
+   "a": 1.44,
+   "b": 2.72,
+   "c": 4.16,
+   "d": 5.84,
+   "e": 8.48
+  },
+  "ratio": 1.0,
+  "asr": "Empezamos por arriba. Sale la bujía, el múltiple de admisión y la tapa de la culata. Después se retira el tensor de la cadenilla y se suelta el piñón del eje de levas. Amarra la cadenilla con un alambre para que no se caiga dentro del motor.",
+  "first": 0.0
+ },
+ "s03": {
+  "dur": 16.48,
+  "marks": {
+   "a": 1.36,
+   "b": 5.2,
+   "c": 10.72,
+   "d": 12.72,
+   "e": 13.92
+  },
+  "ratio": 1.0,
+  "asr": "Ahora la culata. Primero salen los dos tornillos largos del lado de la cadenilla. Después las cuatro tuercas que se aflojan en cruz y de a poco para no torcer la culata. Sale el soporte de balancines, el eje de levas y por último la culata con sus válvulas.",
+  "first": 0.0
+ },
+ "s04": {
+  "dur": 13.84,
+  "marks": {
+   "a": 0.0,
+   "b": 10.0,
+   "c": 12.48
+  },
+  "ratio": 1.0,
+  "asr": "El cilindro sube derecho, sin girarlo. Apenas salga, tapa la boca del cárter con un trapo limpio. Si se suelta un seguro del pasador, no cae adentro. Retira un seguro, empuja el pasador y libera el pistón.",
+  "first": 0.0
+ },
+ "s05": {
+  "dur": 19.92,
+  "marks": {
+   "a": 1.76,
+   "b": 5.04,
+   "c": 9.28,
+   "d": 10.8,
+   "e": 16.16,
+   "f": 18.24
+  },
+  "ratio": 1.0,
+  "asr": "Pasamos al lado izquierdo. Salen la cubierta de la cadena y el pinón de salida. Luego la cubierta de la volante que trae por dentro el plato de bobinas y el motor de arranque. La volante va montada en un cono, se saca con su extractor, nunca a golpes. Detrás quedan los pinones de arranque y la cadenilla con su guía.",
+  "first": 0.0
+ },
+ "s06": {
+  "dur": 25.36,
+  "marks": {
+   "a": 1.12,
+   "b": 3.28,
+   "c": 6.72,
+   "d": 11.92,
+   "e": 18.4,
+   "f": 20.48,
+   "g": 21.68
+  },
+  "ratio": 0.987,
+  "asr": "En el lado derecho retiramos la cubierta del clutch. Se aflojan en cruz los cuatro tornillos de los resortes. Con la tuerca central afuera salen los discos, la corona interna y la corona. El filtro centrífugo se suelta por su tuerca ranurada, con la copa torre, y con él sale el pónio. Siguen los pinones del balanceador, la bomba de aceite y el mecanismo de cambios. Eje, leva y estrella.",
+  "first": 0.0
+ },
+ "s07": {
+  "dur": 16.56,
+  "marks": {
+   "a": 1.92,
+   "b": 4.96,
+   "c": 10.08
+  },
+  "ratio": 1.0,
+  "asr": "Solo falta abrir el carter. Retira el sensor de cambios y los demás accesorios y saca todos los tornillos de las carcasas. Si queda uno solo, no abre. La carcasa derecha se separa con golpes suaves de un mazo de goma, sin meter destornilladores entre las caras.",
+  "first": 0.0
+ },
+ "s08": {
+  "dur": 19.92,
+  "marks": {
+   "a": 1.52,
+   "b": 3.2,
+   "c": 4.72,
+   "d": 7.36,
+   "e": 8.64,
+   "f": 10.0
+  },
+  "ratio": 1.0,
+  "asr": "Con el motor abierto salen las horquillas y sus ejes, el tambor selector, los dos ejes de la caja que salen juntos, el eje balanceador y el cigüeñal. Ya está todo en el banco. Antes de armar, limpia cada pieza, mide lo que tiene desgaste y cambia por nuevos los empaques, los retenes y los seguros.",
+  "first": 0.0
+ },
+ "s09": {
+  "dur": 20.96,
+  "marks": {
+   "a": 0.0,
+   "b": 2.48,
+   "c": 5.04,
+   "d": 7.44,
+   "e": 8.96,
+   "f": 13.76,
+   "g": 15.36
+  },
+  "ratio": 1.0,
+  "asr": "El armado empieza por la carcasa izquierda, con sus rodamientos y un retén nuevo. Entra el cigüeñal, bien aceitado, y el eje balanceador. Los dos ejes de la caja se arman aparte y entran juntos, ya engranados. Luego el tambor selector y las horquillas con sus ejes. Gira el tambor a mano. Deben entrar las cinco marchas.",
+  "first": 0.0
+ },
+ "s11": {
+  "dur": 26.96,
+  "marks": {
+   "a": 3.28,
+   "b": 4.08,
+   "c": 6.08,
+   "d": 7.6,
+   "e": 11.68,
+   "f": 17.84,
+   "g": 24.8
+  },
+  "ratio": 0.979,
+  "asr": "En el lado derecho va primero el mecanismo de cambios, la estrella, la leva de tope con su resorte y el eje de cambios. Luego la bomba de aceite, cebada, con su sedazo limpio. Los pinones del balanceador se montan marca con marca. Con un solo diente corrido el motor vibra. Después el pinón primario y el filtrífugo. Su tuerca ranurada se aprieta a 50 N metro, y encima la tapa del filtro.",
+  "first": 0.0
+ },
+ "s12": {
+  "dur": 23.04,
+  "marks": {
+   "a": 1.52,
+   "b": 4.48,
+   "c": 11.36,
+   "d": 14.56,
+   "e": 18.64,
+   "f": 20.4
+  },
+  "ratio": 0.957,
+  "asr": "Ahora el clutch. Entra la corona, engranando con el pinón primario y la corona interna con los discos mojados en aceite. 5 de fricción y 4 separadores alternados. La tuerca central va a 50 Nm. Los cuatro tornillos de los resortes se aprietan en cruz, a 10. Rodamiento, empujado y la cubierta del clutch con empaque nuevo.",
+  "first": 0.0
+ },
+ "s13": {
+  "dur": 17.44,
+  "marks": {
+   "a": 1.6,
+   "b": 3.04,
+   "c": 4.64,
+   "d": 12.24,
+   "e": 14.0,
+   "f": 16.0
+  },
+  "ratio": 0.96,
+  "asr": "En el lado izquierdo se monta la cadenilla con su guía y los pinones de arranque. La volante entra con el cono limpio y seco y su cuña en la ranura. La tuerca a 50 Nm. Sigue en el motor de arranque, la cubierta con el plato de bobinas y el póngale salida.",
+  "first": 0.0
+ },
+ "s14": {
+  "dur": 20.56,
+  "marks": {
+   "a": 0.0,
+   "b": 7.36,
+   "c": 11.92,
+   "d": 14.72
+  },
+  "ratio": 1.0,
+  "asr": "El pistón tiene una sola posición. Respeta la marca de su cabeza y deja las puntas de los anillos desfasadas. Pasador aceitado y seguros nuevos, bien asentados en su ranura. Con el empaque nuevo y los pines guía puestos, el cilindro baja comprimiendo cada anillo con los dedos, mientras la cadenilla sube por su túnel.",
+  "first": 0.0
+ },
+ "s15": {
+  "dur": 18.88,
+  "marks": {
+   "a": 0.0,
+   "b": 7.2,
+   "c": 8.72,
+   "d": 10.56,
+   "e": 15.92
+  },
+  "ratio": 0.979,
+  "asr": "La culata se arma aparte, con sus válvulas, resortes y retenes nuevos, y baja sobre un empaque nuevo. Entran el eje de levas y el soporte de balancines. Las cuatro tuercas se aprietan en cruz y en dos pasadas, hasta 40 Nm. Al final, los dos tornillos largos a 10.",
+  "first": 0.0
+ },
+ "s16": {
+  "dur": 22.24,
+  "marks": {
+   "a": 0.0,
+   "b": 3.84,
+   "c": 9.36,
+   "d": 16.8,
+   "e": 18.08
+  },
+  "ratio": 0.983,
+  "asr": "Llega el paso más delicado, poner el motor en tiempo. Gira el cigüeñal en sentido antihorario hasta que la T de la volante quede en su marca. Monta el piñón del eje de levas en la cadenilla, con sus dos rayas alineadas y aprieta sus tornillos a 10 Nm. Instala el tensor, da dos vueltas completas a mano y revisa otra vez las marcas.",
+  "first": 0.0
+ },
+ "s17": {
+  "dur": 22.56,
+  "marks": {
+   "a": 0.0,
+   "b": 11.68,
+   "c": 13.84,
+   "d": 15.2,
+   "e": 17.92,
+   "f": 20.88
+  },
+  "ratio": 0.976,
+  "asr": "Con el motor frío y en punto muerto superior de compresión se calibran las válvulas. Admisión, entre 5 y 8 centésimas de milímetro. Escape, entre 8 y 12. Cerramos con la tapa de la culata, el múltiple de admisión y la agujía, a 15 Nm. Por último, los tapones de la cubierta de la volante y la cubierta de la cadena.",
+  "first": 0.0
+ },
+ "s18": {
+  "dur": 22.88,
+  "marks": {
+   "a": 0.0,
+   "b": 11.12,
+   "c": 15.36
+  },
+  "ratio": 0.924,
+  "asr": "Llena con aceite 20W50, 1 litro y 200 mililitros, por venir de un desarme. Antes del primer arranque, dale varias vueltas al motor para que suba el aceite. Después, enciéndelo y revisa fugas, ralentí y nivel. Un último consejo. Confirma siempre los aprietes con el manual de servicio de tu moto. Si este video te sirvió, compártelo.",
+  "first": 0.0
+ }
+}

@@ -1,0 +1,34 @@
+# Taller de contenido de Heison — rutina diaria (4:00 a. m., hora Colombia)
+
+Canal "El taller de H": videos 3D de motos (motor Victory Nitro 151 R y Bajaj Boxer CT100).
+Idioma: español. Calidad máxima: render crf 18, 1080p. Nada de bajar calidad.
+
+## Arranque
+1. `bash /home/claude/videos-gg/taller/setup.sh` (clona primero el repo HEISON-debeloper/videos-gg con add_repo, acceso push).
+2. Lee `calendario.md` (qué ya se hizo) e `ideas.md` (qué falta).
+
+## Qué hacer en cada corrida
+- Revisa en Metricool (blogId 8439292, zona America/Bogota) con getScheduledPosts los próximos 21 días.
+- **Cada día:** crea 1 clip vertical nuevo (30–55 s) con guion propio, narrado, y prográmalo a las 19:00 del siguiente día libre (Facebook REEL, Instagram REEL, TikTok, YouTube short; misma estructura de texto que los clips anteriores: gancho, explicación, "Arma el motor en 3D, gratis 👉 <url> (link en el perfil)", "Video completo en YouTube: El taller de H", 5 hashtags).
+- **Lunes:** si quedan ≥ 6 000 caracteres de voz, en vez del clip prepara el video largo de la semana (1,5–2,5 min, con capítulos) para el miércoles 12:00 (YouTube video + Facebook POST) y 2–3 clips sacados de él. Haz su miniatura (plantillas `ct100/film/out/thumb*.html`, `/tmp/thshot.mjs`) y súbela a Drive/envíala al usuario con SendUserMessage.
+- No dupliques temas que ya estén en `calendario.md`.
+
+## Voz (ElevenLabs)
+- Voz MATIUS `jU52n2bq8LoPvq1kal2C`, modelo `eleven_v4`, generations_count 1, flow `62ZOIk1OFGK5OQSMtpdl`.
+- Antes de generar, revisa `account_get_usage`. Si quedan < 1 500 caracteres: NO generes voz; avisa al usuario y termina.
+- Nunca repitas una generación para "reintentar" (cobra doble).
+
+## Pipeline de video (una carpeta por video, copia de `motor3d/filmc` o `ct100/filmf`)
+script.js (escenas con marcas {x}) → audio por escena en audio/raw/<id>.mp3 → `python3 tools/align.py` → `node tools/mktiming.mjs` → `node tools/timeline.mjs` → `python3 tools/audio.py` (narracion.m4a) → `node tools/render.mjs` (2 workers, crf 18) → concat -c copy + mux audio. Clips verticales: `tools/mkcaps.js` + `tools/clip.mjs` (+ workers en /tmp) + mux del tramo de audio con fades (ver `/tmp/mux.py`).
+- Las rutas están fijas dentro de cada carpeta: al copiar una carpeta de film, reemplaza la ruta vieja por la nueva en tools/*.
+- Antes de renderizar todo, saca 3–4 fotogramas de prueba y míralos.
+- Servidor: `tools/lib.mjs` sirve /home/claude/motor3d (symlinks ct100, ct100film…).
+
+## Publicar
+- Sube los mp4 a `videos-gg/<carpeta>/` (Git LFS), usa `https://media.githubusercontent.com/media/HEISON-debeloper/videos-gg/main/<ruta>` como media en createScheduledPost. Metricool copia el archivo; después `git rm` de esos mp4 y push.
+- Miniaturas en Metricool no (canal sin verificar): se las mandas al usuario.
+
+## Reglas de seguridad
+- Nunca uses ni guardes tokens pegados por el usuario. Solo acceso por add_repo.
+- No borres con rm -rf carpetas del usuario; si un control de seguridad bloquea algo, no lo esquives.
+- Al terminar: actualiza `calendario.md` (fecha, tema, archivo, fecha programada), haz commit/push, y manda al usuario un resumen corto en español con SendUserMessage (qué se creó, cuándo sale, créditos de voz restantes).

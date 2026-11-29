@@ -1,0 +1,10 @@
+import { serve, launch } from '/home/claude/motor3d/film/tools/lib.mjs';
+const { srv, port } = await serve(); const { browser, page } = await launch();
+await page.setViewportSize({width:1920,height:1080});
+await page.goto(`http://127.0.0.1:${port}/film/index.html`);
+await page.evaluate(() => window.film.ready);
+await page.evaluate(() => { film.seek(168, true); });
+await page.screenshot({path:'/tmp/s150.jpg',type:'jpeg',quality:80});
+await page.evaluate(() => { film.seek(176, true); });
+await page.screenshot({path:'/tmp/s250.jpg',type:'jpeg',quality:80});
+await browser.close(); srv.close();

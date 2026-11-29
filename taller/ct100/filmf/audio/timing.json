@@ -1,0 +1,94 @@
+{
+ "s00": {
+  "dur": 9.12,
+  "marks": {
+   "x": 3.2,
+   "y": 4.64
+  },
+  "ratio": 0.968,
+  "asr": "Este es el motor de la Boxer CT100. Vamos a sacarlo de la moto y a verlo por dentro para entender cómo convierte gasolina en movimiento.",
+  "first": 0.0
+ },
+ "s01": {
+  "dur": 14.72,
+  "marks": {
+   "a": 2.56,
+   "b": 5.6,
+   "c": 7.68
+  },
+  "ratio": 0.951,
+  "asr": "Todo gira alrededor de tres piezas. El pistón sube y baja dentro del cilindro. La biela lo une al cigüeñal y el cigüeñal convierte ese sube y baja en giro. Cada carrera del pistón son 45 milímetros.",
+  "first": 0.0
+ },
+ "s02": {
+  "dur": 9.2,
+  "marks": {
+   "a": 0.0,
+   "b": 5.36
+  },
+  "ratio": 1.0,
+  "asr": "Primer tiempo, admisión. El pistón baja, la válvula de admisión se abre y entra la mezcla de aire y gasolina que viene del carburador.",
+  "first": 0.0
+ },
+ "s03": {
+  "dur": 9.68,
+  "marks": {
+   "a": 0.0
+  },
+  "ratio": 1.0,
+  "asr": "Segundo tiempo, compresión. Las dos válvulas se cierran y el pistón sube, apretando la mezcla en un espacio nueve veces y media más pequeño.",
+  "first": 0.0
+ },
+ "s04": {
+  "dur": 11.12,
+  "marks": {
+   "a": 0.0,
+   "b": 4.4
+  },
+  "ratio": 1.0,
+  "asr": "Tercer tiempo, explosión. La bujía salta la chispa, la mezcla se quema y empuja el pistón hacia abajo con fuerza. Es el único tiempo que produce trabajo.",
+  "first": 0.0
+ },
+ "s05": {
+  "dur": 10.0,
+  "marks": {
+   "a": 0.0,
+   "b": 4.0
+  },
+  "ratio": 1.0,
+  "asr": "Cuarto tiempo. Escape. Se abre la válvula de escape y el pistón sube empujando los gases quemados hacia el silenciador, y el ciclo vuelve a empezar.",
+  "first": 0.0
+ },
+ "s06": {
+  "dur": 16.48,
+  "marks": {
+   "a": 0.0,
+   "b": 5.92,
+   "c": 11.68
+  },
+  "ratio": 0.944,
+  "asr": "Cuatro tiempos son dos vueltas del cigüeñal. Por eso el eje de levas gira a la mitad. Su piñón tiene 28 dientes y el del cigüeñal 14, unidos por la cadenilla. Las levas empujan los balancines y los balancines abren las válvulas.",
+  "first": 0.0
+ },
+ "s07": {
+  "dur": 14.0,
+  "marks": {
+   "a": 0.0,
+   "b": 8.08,
+   "c": 10.64
+  },
+  "ratio": 0.89,
+  "asr": "La fuerza sale por el lado derecho. El piñón del cigüeñal, de 21 dientes, mue la corona del clutch, de 75. De ahí pasa a la caja de cuatro cambios y sale por el piñón de 14 dientes hacia la cadena.",
+  "first": 0.0
+ },
+ "s08": {
+  "dur": 12.64,
+  "marks": {
+   "a": 0.0,
+   "b": 4.32
+  },
+  "ratio": 0.919,
+  "asr": "Y todo esto pasa hasta 7,500 veces por minuto. Así funciona por dentro el motor de la boxer. Ármalo y míralo girar tú mismo en 3D. El enlace está en la descripción.",
+  "first": 0.0
+ }
+}

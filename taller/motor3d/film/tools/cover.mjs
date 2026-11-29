@@ -1,0 +1,11 @@
+import { serve, launch } from '/home/claude/motor3d/film/tools/lib.mjs';
+import fs from 'fs';
+const { srv, port } = await serve(); const { browser, page } = await launch(1920, 1080);
+await page.goto(`http://127.0.0.1:${port}/film/index.html`);
+await page.evaluate(() => window.film.ready);
+await page.evaluate(() => { film.seek(9, true); ['hud','title','endc','scrim','banner','fade','shade'].forEach((i) => { const e = document.getElementById(i); if (e) e.style.display = 'none'; }); });
+await new Promise((r) => setTimeout(r, 300));
+const cdp = await page.context().newCDPSession(page);
+const s = await cdp.send('Page.captureScreenshot', { format: 'png' });
+fs.writeFileSync('/tmp/cover.png', Buffer.from(s.data, 'base64'));
+await browser.close(); srv.close();

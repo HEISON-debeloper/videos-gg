@@ -1,0 +1,79 @@
+{
+ "s00": {
+  "dur": 10.32,
+  "marks": {
+   "x": 4.16,
+   "y": 7.68
+  },
+  "ratio": 1.0,
+  "asr": "Este es el motor de la Victory Nitro 151R. Hoy vemos cómo pasa la fuerza del cigüeñal a la rueda, el clutch y la caja de cinco cambios.",
+  "first": 0.0
+ },
+ "s01": {
+  "dur": 11.28,
+  "marks": {
+   "a": 0.0,
+   "b": 4.24
+  },
+  "ratio": 0.903,
+  "asr": "Todo empieza en el pinón primario del cigüeñal, de 22 dientes. Mueve la corona del clutch, de 69. Así la corona gira unas tres veces más despacio que el motor.",
+  "first": 0.0
+ },
+ "s02": {
+  "dur": 18.08,
+  "marks": {
+   "a": 0.0,
+   "b": 4.72,
+   "c": 11.36,
+   "d": 16.0
+  },
+  "ratio": 0.998,
+  "asr": "Dentro de la corona van los discos de fricción alternados con los separadores. Los resortes los aprietan contra el plato de presión y todo gira junto. El clutch está pegado. Cuando alas la leva, el empujador separa el plato, los discos patinan y el motor queda suelto de la caja.",
+  "first": 0.0
+ },
+ "s03": {
+  "dur": 12.08,
+  "marks": {
+   "a": 0.0,
+   "b": 4.24,
+   "c": 6.48
+  },
+  "ratio": 1.0,
+  "asr": "La caja tiene dos ejes, el eje clutch, que recibe la fuerza, y el eje de salida, que la entrega. Los pinones de los dos están siempre engranados, por eso se llama de toma constante.",
+  "first": 0.0
+ },
+ "s04": {
+  "dur": 20.96,
+  "marks": {
+   "a": 0.0,
+   "b": 6.24,
+   "c": 12.88,
+   "d": 17.04
+  },
+  "ratio": 0.905,
+  "asr": "Entonces, ¿cómo cambia? Algunos pinones giran libres en su eje y otros se deslican. Cuando un piñón deslizante se pega a su vecino con sus dientes laterales, esa pareja queda trabajando. Primera es la más corta, 40 dientes contra 13. Quinta es la más larga, 26 contra 28.",
+  "first": 0.0
+ },
+ "s05": {
+  "dur": 16.48,
+  "marks": {
+   "a": 0.0,
+   "b": 5.36,
+   "c": 7.04,
+   "d": 11.36
+  },
+  "ratio": 1.0,
+  "asr": "Los mueve el selector. Al pisar el pedal, el eje de cambios gira la estrella. La estrella gira el tambor y las ranuras del tambor empujan las horquillas de un lado a otro. Cada posición del tambor es un cambio, y entre primera y segunda queda el neutro.",
+  "first": 0.0
+ },
+ "s06": {
+  "dur": 10.88,
+  "marks": {
+   "a": 0.0,
+   "b": 4.16
+  },
+  "ratio": 1.0,
+  "asr": "Al final, la fuerza sale por el piñón de salida hacia la cadena. Así funcionan el clutch y la caja. Ármalo tú mismo en 3D. El enlace está en la descripción.",
+  "first": 0.0
+ }
+}

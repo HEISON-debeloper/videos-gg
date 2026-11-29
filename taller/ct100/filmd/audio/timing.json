@@ -1,0 +1,181 @@
+{
+ "s00": {
+  "dur": 15.68,
+  "marks": {
+   "x": 3.68,
+   "y": 9.2
+  },
+  "ratio": 0.93,
+  "asr": "Esta es la Bajage Boxer CT100 completa. Hoy la desarmamos entera, de afuera, hasta dejar el motor empiezas. Antes de empezar, moto fría, gasolina cerrada y una bandeja marcada para cada grupo de tornillos.",
+  "first": 0.0
+ },
+ "s01": {
+  "dur": 12.56,
+  "marks": {
+   "a": 0.0,
+   "b": 3.04,
+   "c": 6.8,
+   "d": 10.56
+  },
+  "ratio": 0.993,
+  "asr": "Primero salen los espejos y las calcomanías, luego la parrilla, el sillín y las tapas laterales. Cierra el grifo, suelta la manguera y levanta el tanque. Al final, los guardavarros.",
+  "first": 0.0
+ },
+ "s02": {
+  "dur": 18.08,
+  "marks": {
+   "a": 1.6,
+   "b": 5.6,
+   "c": 9.44,
+   "d": 12.8
+  },
+  "ratio": 1.0,
+  "asr": "La parte eléctrica. Atrás, el stop, las direccionales y el portaplaca. Al frente, la farola, el velocímetro y el pito. Desconecta la bobina, el CDI y el regulador. Y por último, los comandos del manubrio. Marca cada conector antes de soltarlo.",
+  "first": 0.0
+ },
+ "s03": {
+  "dur": 12.96,
+  "marks": {
+   "a": 0.0,
+   "b": 1.12,
+   "c": 2.4,
+   "d": 7.44,
+   "e": 9.12
+  },
+  "ratio": 1.0,
+  "asr": "Salen los cables y el manubrio. El escape. Primero las tuercas de la culata y luego el soporte de atrás. La caja del filtro de aire y el carburador, que se guarda tapado para que no le entre mugre.",
+  "first": 0.0
+ },
+ "s04": {
+  "dur": 12.4,
+  "marks": {
+   "a": 0.0,
+   "b": 2.32,
+   "c": 5.12,
+   "d": 8.56
+  },
+  "ratio": 1.0,
+  "asr": "Suelta la varilla del freno trasero. Abre la unión de la cadena y retírala. Sale la rueda trasera, con su campana y su sprocket, y luego la delantera, con el cable del velocímetro desconectado.",
+  "first": 0.0
+ },
+ "s05": {
+  "dur": 8.64,
+  "marks": {
+   "a": 0.0
+  },
+  "ratio": 1.0,
+  "asr": "El motor sale del chasis entre dos personas. Primero se quitan los tornillos de arriba y luego los de adelante, sosteniéndolo desde abajo.",
+  "first": 0.0
+ },
+ "s06": {
+  "dur": 12.56,
+  "marks": {
+   "a": 0.0,
+   "b": 3.28,
+   "c": 4.48,
+   "d": 6.16,
+   "e": 8.24,
+   "f": 9.04,
+   "g": 10.72
+  },
+  "ratio": 1.0,
+  "asr": "Del chasis salen los gatos y los reposapiés, los amortiguadores y el brazo oscilante. Adelante, los telescópicos, la espiga y las cunas de dirección. El chasis queda limpio.",
+  "first": 0.0
+ },
+ "s07": {
+  "dur": 15.2,
+  "marks": {
+   "a": 2.16,
+   "b": 3.68,
+   "c": 4.56,
+   "d": 6.4,
+   "e": 7.92,
+   "f": 9.84
+  },
+  "ratio": 0.992,
+  "asr": "Ahora el motor, en el banco. La cubierta de la cadena, la agujía y el múltiple de admisión. La tapa de culata. Afloja el tensor de la cadenilla y suelta el piñón del eje de levas. Amarra la cadenilla con un alambre para que no caiga.",
+  "first": 0.0
+ },
+ "s08": {
+  "dur": 12.56,
+  "marks": {
+   "a": 0.0,
+   "b": 3.52,
+   "c": 6.16,
+   "d": 8.16
+  },
+  "ratio": 1.0,
+  "asr": "Los tornillos de culata se aflojan en cruz y de a poco. Salen los balancines y el eje de levas, y la culata sube derecha. En el banco se le sacan las válvulas, con su resorte y sus cuñas.",
+  "first": 0.0
+ },
+ "s09": {
+  "dur": 11.2,
+  "marks": {
+   "a": 0.0,
+   "b": 5.28,
+   "c": 7.44
+  },
+  "ratio": 1.0,
+  "asr": "El cilindro sube derecho, sin girarlo. Tapa la boca del cárter con un trapo. Sale la junta con los pines guía y el pistón, retirando un seguro y empujando el pasador.",
+  "first": 0.0
+ },
+ "s10": {
+  "dur": 11.6,
+  "marks": {
+   "a": 1.28,
+   "b": 2.48,
+   "c": 4.32,
+   "d": 5.84,
+   "e": 9.76
+  },
+  "ratio": 0.996,
+  "asr": "Lado izquierdo. El pedal de cambios y la cubierta del volante. El pñón de salida. El volante se saca con extractor, nunca a golpes. Y el plato de bobinas.",
+  "first": 0.08
+ },
+ "s11": {
+  "dur": 19.44,
+  "marks": {
+   "a": 1.2,
+   "b": 2.48,
+   "c": 4.0,
+   "d": 5.52,
+   "e": 8.48,
+   "f": 11.76,
+   "g": 13.04,
+   "h": 13.92,
+   "i": 16.56,
+   "j": 18.16
+  },
+  "ratio": 0.996,
+  "asr": "Lado derecho. El conducto de aceite y el pedal crank. La cubierta del clutch. La leva del clutch y la estrella del selector. Los seis tornillos de los resortes se aflojan en cruz. Sanen los discos, la corona, el filtro centrífugo que se limpia por dentro, los pinones del cigüeñal y la bomba de aceite.",
+  "first": 0.08
+ },
+ "s12": {
+  "dur": 14.08,
+  "marks": {
+   "a": 0.0,
+   "b": 2.64,
+   "c": 7.28
+  },
+  "ratio": 0.997,
+  "asr": "Dren el aceite si no lo hiciste antes. Saca todos los tornillos de las carcasas. Si queda uno, no abre. La carcasa derecha se separa con golpes suaves de mazo de goma, nunca metiendo un destornillador entre las caras.",
+  "first": 0.0
+ },
+ "s13": {
+  "dur": 20.48,
+  "marks": {
+   "a": 1.44,
+   "b": 2.56,
+   "c": 3.84,
+   "d": 5.52,
+   "e": 8.08,
+   "f": 10.24,
+   "g": 11.28,
+   "h": 12.96,
+   "i": 13.84
+  },
+  "ratio": 1.0,
+  "asr": "Con el motor abierto salen el eje crank, el eje de cambios, el tambor con sus horquillas y los dos ejes de la caja, juntos. Luego el cigüeñal con su biela y la cadenilla. Por último, los retenes, la balinera y la carcasa izquierda queda vacía. Ármala tú mismo en 3D. El enlace está en la descripción.",
+  "first": 0.0
+ }
+}

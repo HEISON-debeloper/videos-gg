@@ -1,0 +1,192 @@
+{
+ "s00": {
+  "dur": 16.96,
+  "marks": {
+   "x": 5.6,
+   "y": 11.04
+  },
+  "ratio": 0.941,
+  "asr": "Esta es la Bajage Boxer CT-100, una de las motos más vendidas de Colombia. Su motor es un monocilíndrico de 100 centímetros cúbicos, con caja de 4 cambios. En este video la armamos completa, pieza por pieza, con las referencias del catálogo de Auteco.",
+  "first": 0.0
+ },
+ "s01": {
+  "dur": 33.92,
+  "marks": {
+   "a": 0.0,
+   "b": 4.32,
+   "c": 8.32,
+   "d": 11.28,
+   "e": 14.48,
+   "f": 21.12,
+   "g": 25.44,
+   "h": 30.56,
+   "i": 31.6
+  },
+  "ratio": 0.95,
+  "asr": "El motor se arma sobre la carcasa izquierda, limpia y soplada. Primero la balinera, los reténes nuevos y el switch de neutro. Entra el cigüeñal con su biela, bien aceitado, y la cadenilla, amarrada arriba para que no caiga. El eje de salida se arma aparte, con sus pinones de 36, 32 y 27 dientes. Lo mismo el eje primario. Los dos entran juntos, ya engranados. Luego el tambor y las horquillas. Gíralo a mano y deben entrar los cuatro cambios. El eje de cambios y el eje crank cierran esta etapa.",
+  "first": 0.0
+ },
+ "s02": {
+  "dur": 16.08,
+  "marks": {
+   "a": 0.0,
+   "b": 8.0,
+   "c": 11.04
+  },
+  "ratio": 1.0,
+  "asr": "Con los pines guía en su sitio, la carcasa derecha baja derecha, con golpes suaves de mazo de goma, nunca haciendo palanca. Los tornillos se aprietan en cruz y de a poco. Abajo, la rejilla del aceite limpia y el tornillo de drenaje con arandela nueva.",
+  "first": 0.0
+ },
+ "s03": {
+  "dur": 29.28,
+  "marks": {
+   "a": 1.92,
+   "b": 4.4,
+   "c": 9.44,
+   "d": 12.32,
+   "e": 15.44,
+   "f": 19.44,
+   "g": 22.32,
+   "h": 25.12,
+   "i": 26.72,
+   "j": 27.76
+  },
+  "ratio": 0.955,
+  "asr": "Seguimos por el lado derecho. La bomba de aceite entra cebada. Luego los pinones del cigüeñal. El de 21 dientes mueve la corona del clutch. El filtrífugo, limpio por dentro. La corona del clutch, de 75 dientes. La manzana y los discos, alternados y mojados en aceite. Los seis tornillos de los resortes en cruz. La leva del clutch y la estrella del selector. Cubierta con junta nueva, el pedal crank y el conducto de aceite.",
+  "first": 0.0
+ },
+ "s04": {
+  "dur": 14.88,
+  "marks": {
+   "a": 1.84,
+   "b": 4.48,
+   "c": 9.44,
+   "d": 12.0,
+   "e": 13.44
+  },
+  "ratio": 0.94,
+  "asr": "Ahora el lado izquierdo. El plato de bobinas con su junta. El volante entra con el cono limpio y seco, y la cuña en su ranura. El pinón de salida de 14 dientes, la cubierta y el pedal de cambios.",
+  "first": 0.0
+ },
+ "s05": {
+  "dur": 12.72,
+  "marks": {
+   "a": 0.0,
+   "b": 6.16,
+   "c": 8.08
+  },
+  "ratio": 1.0,
+  "asr": "El pistón lleva la flecha hacia el escape y las puntas de los anillos desfasadas, seguros nuevos, junta nueva y pines guía, y el cilindro baja comprimiendo cada anillo con los dedos, sin girarlo.",
+  "first": 0.0
+ },
+ "s06": {
+  "dur": 14.8,
+  "marks": {
+   "a": 0.0,
+   "b": 5.04,
+   "c": 8.24,
+   "d": 10.88
+  },
+  "ratio": 1.0,
+  "asr": "La culata se arma aparte, con válvulas, resortes y retenes nuevos. Baja sobre su junta con la cadenilla por el túnel. Entran el eje de levas y los balancines, y los tornillos de culata se aprietan en cruz y en dos pasadas.",
+  "first": 0.0
+ },
+ "s07": {
+  "dur": 28.0,
+  "marks": {
+   "a": 0.0,
+   "b": 10.08,
+   "c": 13.68,
+   "d": 17.76,
+   "e": 20.24,
+   "f": 22.4,
+   "g": 23.44,
+   "h": 25.6
+  },
+  "ratio": 0.981,
+  "asr": "Llega el paso más delicado, poner el motor en tiempo. Late del volante en su marca y la marca del pinón de 28 dientes alineada con la de la culata. Entra el tensor y se dan dos vueltas a mano para revisar. Con el motor frío se calibran las válvulas según el manual de servicio. Tapa de culata y tapas de válvulas. Múltiple de admisión, conjunta nueva y la bujía. La cubierta de la cadena va al final y el motor queda listo para su aceite.",
+  "first": 0.0
+ },
+ "s08": {
+  "dur": 20.32,
+  "marks": {
+   "a": 0.0,
+   "b": 4.08,
+   "c": 5.52,
+   "d": 8.8,
+   "e": 12.48,
+   "f": 14.4,
+   "g": 17.52
+  },
+  "ratio": 1.0,
+  "asr": "Segunda parte, la moto. El chasis va al banco, con las cunas de dirección y la espiga que debe girar suave y sin juego. Los telescópicos se arman con su resorte y su aceite. Atrás, el brazo oscilante y los dos amortiguadores, en la misma posición. Con el gato central, la moto queda parada.",
+  "first": 0.0
+ },
+ "s09": {
+  "dur": 9.6,
+  "marks": {
+   "a": 0.0
+  },
+  "ratio": 1.0,
+  "asr": "El motor entra al chasis entre dos personas. Primero los soportes delanteros, luego los de arriba, con todos los tornillos puestos antes de apretar.",
+  "first": 0.0
+ },
+ "s10": {
+  "dur": 17.84,
+  "marks": {
+   "a": 0.0,
+   "b": 4.96,
+   "c": 8.56,
+   "d": 14.24
+  },
+  "ratio": 0.922,
+  "asr": "La rueda delantera, con su campana, bandas y el pinón del velocímetro. La trasera con el sprocket de 47 dientes. La cadena de 114 eslabones. El clip de la unión con la abertura hacia atrás. Y el freno trasero, con juego en el pedal antes de frenar.",
+  "first": 0.0
+ },
+ "s11": {
+  "dur": 10.16,
+  "marks": {
+   "a": 0.0,
+   "b": 4.0,
+   "c": 7.36
+  },
+  "ratio": 0.952,
+  "asr": "El carburador PB16 va sobre un insulador nuevo, la caja del filtro con el elemento limpio y seco, y el escape conjunta nueva en la culata.",
+  "first": 0.0
+ },
+ "s12": {
+  "dur": 10.08,
+  "marks": {
+   "a": 0.0,
+   "b": 4.16
+  },
+  "ratio": 1.0,
+  "asr": "El manubrio, con sus antivibrantes, manillares y levas. Los cables bajan sin dobleces fuertes. Al girar el manubrio, el ralentí no debe subir.",
+  "first": 0.0
+ },
+ "s13": {
+  "dur": 16.88,
+  "marks": {
+   "a": 0.0,
+   "b": 3.04,
+   "c": 6.56,
+   "d": 11.52
+  },
+  "ratio": 0.942,
+  "asr": "La parte eléctrica, comandos y switches. La bobina de alta, el CDI y el regulador. Al frente, la farola de 35W, el velocímetro y el pito. Atrás, el stop y las direccionales. Prueba todas las luces antes de cerrar.",
+  "first": 0.0
+ },
+ "s14": {
+  "dur": 16.8,
+  "marks": {
+   "a": 0.0,
+   "b": 2.24,
+   "c": 5.76,
+   "d": 8.88,
+   "e": 10.16
+  },
+  "ratio": 0.974,
+  "asr": "Para terminar, los guardavarros, el tanque sobre sus cauchos, con el grifo y la manguera, las tapas laterales, el sillín y la parrilla, y los espejos. Así queda la Boxer C-100 completa. Ármala tú mismo en 3D. El enlace está en la descripción.",
+  "first": 0.0
+ }
+}

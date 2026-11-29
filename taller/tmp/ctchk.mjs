@@ -1,0 +1,12 @@
+import { serve, launch } from '/home/claude/motor3d/film/tools/lib.mjs';
+const { srv, port } = await serve(); const { browser, page, errs } = await launch(1400, 900);
+await page.route('**/cdn.jsdelivr.net/npm/three@0.147.0/**', (r) => { const u = r.request().url().split('three@0.147.0/')[1]; r.fulfill({ path: '/home/claude/motor3d/node_modules/three/' + u }); });
+await page.goto(`http://127.0.0.1:${port}/ct100/index.html`);
+await page.waitForTimeout(6000);
+const info = await page.evaluate(() => { const M = window.M3D; if (!M) return 'noM3D'; const T = THREE, bad = [];
+  M.parts.forEach((p) => { const b = new T.Box3().setFromObject(p.root); if (![b.min.x, b.max.x].every(Number.isFinite)) bad.push(p.id); });
+  const ids = new Set(M.parts.map((p) => p.id)), inSteps = new Set(); M.STEPS.forEach((s) => s.ids.forEach((i) => inSteps.add(i)));
+  return JSON.stringify({ n: M.parts.length, bad, notInSteps: [...ids].filter((i) => !inSteps.has(i)), missing: [...inSteps].filter((i) => !ids.has(i)) }); });
+console.log(info); console.log(errs.slice(0, 8).join('\n'));
+await page.screenshot({ path: '/tmp/ct_a.jpg', type: 'jpeg', quality: 80 }); await page.evaluate(() => { M3D.app.setXray(true); M3D.app.fit(M3D.app.boxAt ? null : null, 'der', false); }).catch(e=>console.log('e',e.message)); await page.evaluate(() => { M3D.app.setXray(false); M3D.app.setExplode(1); M3D.app.fit(M3D.app.boxAt(1), 'iso', false); }).catch(e=>console.log('e2',e.message)); await page.waitForTimeout(1500); await page.screenshot({ path: '/tmp/ct_c.jpg', type: 'jpeg', quality: 80 }); await page.screenshot({ path: '/tmp/ct_b0.jpg', type: 'jpeg', quality: 80 });
+await browser.close(); srv.close();

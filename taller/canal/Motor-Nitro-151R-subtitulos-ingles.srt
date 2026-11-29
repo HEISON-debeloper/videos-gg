@@ -1,0 +1,497 @@
+1
+00:00:01,100 --> 00:00:05,075
+This is the engine of
+the Victory Nitro 151 R:
+
+2
+00:00:05,095 --> 00:00:09,156
+a four-stroke single with
+an overhead camshaft,
+
+3
+00:00:09,176 --> 00:00:12,630
+a five-speed gearbox and electric start.
+
+4
+00:00:12,700 --> 00:00:13,990
+This is how it works inside.
+
+5
+00:00:14,060 --> 00:00:18,851
+In this video we'll take it completely
+apart and then put it back together,
+
+6
+00:00:18,871 --> 00:00:21,160
+step by step, with its torque specs.
+
+7
+00:00:24,130 --> 00:00:29,100
+Before you loosen the first bolt, drain
+the oil and wash the outside of the engine.
+
+8
+00:00:29,170 --> 00:00:32,254
+Remove the two plugs on
+the flywheel cover and turn
+
+9
+00:00:32,274 --> 00:00:35,236
+the crankshaft to top dead
+center on compression,
+
+10
+00:00:35,256 --> 00:00:37,610
+with the T on the flywheel at its mark.
+
+11
+00:00:38,130 --> 00:00:43,470
+And keep labeled trays at hand: every
+bolt goes back where it came from.
+
+12
+00:00:44,720 --> 00:00:46,090
+We start at the top.
+
+13
+00:00:46,160 --> 00:00:50,490
+Out come the spark plug, the intake
+manifold and the cylinder head cover.
+
+14
+00:00:50,560 --> 00:00:54,890
+Then remove the cam chain tensioner
+and unbolt the camshaft sprocket.
+
+15
+00:00:54,960 --> 00:00:59,900
+Tie the cam chain with a piece of
+wire so it can't fall into the engine.
+
+16
+00:01:01,120 --> 00:01:02,410
+Now the cylinder head.
+
+17
+00:01:02,480 --> 00:01:06,250
+First the two long bolts on
+the cam chain side come out.
+
+18
+00:01:06,320 --> 00:01:09,142
+Then the four nuts, loosened
+in a criss-cross pattern
+
+19
+00:01:09,162 --> 00:01:11,770
+and a little at a time,
+so the head doesn't warp.
+
+20
+00:01:11,840 --> 00:01:17,580
+Out come the rocker arm holder, the camshaft
+and, finally, the head with its valves.
+
+21
+00:01:18,820 --> 00:01:20,750
+The cylinder lifts straight
+up, without twisting it.
+
+22
+00:01:20,820 --> 00:01:25,363
+As soon as it's off, cover the
+crankcase opening with a clean rag:
+
+23
+00:01:25,383 --> 00:01:28,750
+if a piston pin clip slips,
+it won't fall inside.
+
+24
+00:01:28,820 --> 00:01:32,640
+Remove one clip, push the
+pin out and free the piston.
+
+25
+00:01:33,880 --> 00:01:35,570
+Now the left side.
+
+26
+00:01:35,640 --> 00:01:38,850
+The chain cover and the
+drive sprocket come off.
+
+27
+00:01:38,920 --> 00:01:44,610
+Then the flywheel cover, which carries
+the stator inside, and the starter motor.
+
+28
+00:01:44,680 --> 00:01:49,970
+The flywheel sits on a taper: remove
+it with its puller, never by hammering.
+
+29
+00:01:50,040 --> 00:01:53,780
+Behind it are the starter gears
+and the cam chain with its guide.
+
+30
+00:01:55,020 --> 00:01:58,230
+On the right side, we
+remove the clutch cover.
+
+31
+00:01:58,300 --> 00:02:01,670
+The four spring bolts are
+loosened in a criss-cross pattern.
+
+32
+00:02:01,740 --> 00:02:06,870
+With the center nut off, the plates, the
+clutch hub and the clutch basket come out.
+
+33
+00:02:06,940 --> 00:02:09,811
+The centrifugal oil filter is
+released by its slotted nut,
+
+34
+00:02:09,831 --> 00:02:13,350
+using the special socket, and the
+primary drive gear comes out with it.
+
+35
+00:02:13,420 --> 00:02:15,439
+Next come the balancer gears,
+
+36
+00:02:15,459 --> 00:02:20,360
+the oil pump and the gearshift
+mechanism: shaft, stopper arm and star.
+
+37
+00:02:21,580 --> 00:02:23,430
+All that's left is to split the crankcase.
+
+38
+00:02:23,500 --> 00:02:27,155
+Remove the gear position sensor
+and the other accessories,
+
+39
+00:02:27,175 --> 00:02:31,590
+and take out every crankcase bolt:
+if even one is left, it won't open.
+
+40
+00:02:31,660 --> 00:02:35,528
+The right half comes off with
+gentle taps from a rubber mallet,
+
+41
+00:02:35,548 --> 00:02:38,120
+never with screwdrivers between the faces.
+
+42
+00:02:39,350 --> 00:02:44,125
+With the engine open, out come the shift
+forks and their shafts, the shift drum,
+
+43
+00:02:44,145 --> 00:02:47,002
+the two gearbox shafts,
+which come out together,
+
+44
+00:02:47,022 --> 00:02:49,280
+the balancer shaft and the crankshaft.
+
+45
+00:02:49,350 --> 00:02:51,120
+Everything is on the bench.
+
+46
+00:02:51,190 --> 00:02:55,342
+Before assembly, clean every
+part, measure anything that wears,
+
+47
+00:02:55,362 --> 00:02:59,250
+and replace the gaskets, oil
+seals and clips with new ones.
+
+48
+00:03:02,430 --> 00:03:07,400
+Assembly starts with the left crankcase
+half, with its bearings and a new oil seal.
+
+49
+00:03:07,470 --> 00:03:11,320
+In goes the crankshaft, well
+oiled, and the balancer shaft.
+
+50
+00:03:11,390 --> 00:03:16,120
+The two gearbox shafts are assembled
+outside and go in together, already meshed.
+
+51
+00:03:16,190 --> 00:03:19,000
+Then the shift drum and the
+forks with their shafts.
+
+52
+00:03:19,070 --> 00:03:23,370
+Turn the drum by hand: all
+five gears must engage.
+
+53
+00:03:24,620 --> 00:03:29,590
+To close it up, the faces must be
+clean and both dowel pins in place.
+
+54
+00:03:29,660 --> 00:03:34,550
+The right half, with its bearings, goes
+on straight and without forcing it.
+
+55
+00:03:34,620 --> 00:03:37,418
+The bolts are tightened
+in a criss-cross pattern,
+
+56
+00:03:37,438 --> 00:03:39,430
+in two passes, to 10 newton meters.
+
+57
+00:03:39,500 --> 00:03:43,110
+Before going on, check that everything
+spins freely and that the gears shift.
+
+58
+00:03:43,180 --> 00:03:49,080
+Then fit the drain plug, at 20 newton
+meters, and the gear position sensor.
+
+59
+00:03:50,320 --> 00:03:53,815
+On the right side, the
+gearshift mechanism goes first:
+
+60
+00:03:53,835 --> 00:03:57,850
+the star, the stopper arm with
+its spring and the shift shaft.
+
+61
+00:03:57,920 --> 00:04:01,930
+Then the oil pump, primed,
+with its strainer clean.
+
+62
+00:04:02,000 --> 00:04:07,640
+The balancer gears are fitted mark to mark:
+one tooth off and the engine vibrates.
+
+63
+00:04:08,160 --> 00:04:10,090
+After that, the primary drive
+gear and the centrifugal filter.
+
+64
+00:04:10,160 --> 00:04:15,050
+Its slotted nut is tightened
+to 50 newton meters.
+
+65
+00:04:15,120 --> 00:04:17,260
+And on top, the filter cover.
+
+66
+00:04:18,480 --> 00:04:19,930
+Now the clutch.
+
+67
+00:04:20,000 --> 00:04:23,310
+The basket goes in, meshing
+with the primary gear,
+
+68
+00:04:23,330 --> 00:04:26,174
+then the hub with the
+plates soaked in oil:
+
+69
+00:04:26,194 --> 00:04:29,770
+five friction discs and four
+steel plates, alternated.
+
+70
+00:04:29,840 --> 00:04:32,970
+The center nut goes to 50 newton meters.
+
+71
+00:04:33,040 --> 00:04:37,050
+The four spring bolts are
+tightened criss-cross, to 10.
+
+72
+00:04:37,120 --> 00:04:41,500
+Bearing, lifter and the clutch
+cover, with a new gasket.
+
+73
+00:04:42,750 --> 00:04:47,320
+On the left side, fit the cam chain
+with its guide and the starter gears.
+
+74
+00:04:47,390 --> 00:04:51,400
+The flywheel goes on with the taper
+clean and dry, and its key in the slot.
+
+75
+00:04:51,470 --> 00:04:54,920
+The nut, to 50 newton meters.
+
+76
+00:04:54,990 --> 00:05:00,170
+Next the starter motor, the cover with
+the stator and the drive sprocket.
+
+77
+00:05:01,450 --> 00:05:03,924
+The piston only fits one way:
+
+78
+00:05:03,944 --> 00:05:08,740
+follow the mark on its crown,
+and stagger the ring gaps.
+
+79
+00:05:08,810 --> 00:05:13,300
+Oiled piston pin and new clips,
+fully seated in their grooves.
+
+80
+00:05:13,370 --> 00:05:15,773
+With a new gasket and
+the dowel pins in place,
+
+81
+00:05:15,793 --> 00:05:19,567
+the cylinder slides down while you
+compress each ring with your fingers,
+
+82
+00:05:19,587 --> 00:05:21,990
+and the cam chain comes
+up through its tunnel.
+
+83
+00:05:23,220 --> 00:05:26,421
+The head is assembled
+separately, with its valves,
+
+84
+00:05:26,441 --> 00:05:30,350
+springs and new valve seals,
+and goes down onto a new gasket.
+
+85
+00:05:30,420 --> 00:05:33,710
+In go the camshaft and
+the rocker arm holder.
+
+86
+00:05:33,780 --> 00:05:39,070
+The four nuts are tightened criss-cross,
+in two passes, up to 40 newton meters.
+
+87
+00:05:39,140 --> 00:05:42,080
+Finally, the two long bolts, to 10.
+
+88
+00:05:43,320 --> 00:05:47,090
+Now the most delicate step:
+setting the valve timing.
+
+89
+00:05:47,160 --> 00:05:49,781
+Turn the crankshaft counterclockwise until
+
+90
+00:05:49,801 --> 00:05:52,610
+the T on the flywheel
+lines up with its mark.
+
+91
+00:05:52,680 --> 00:05:55,552
+Fit the camshaft sprocket
+onto the cam chain,
+
+92
+00:05:55,572 --> 00:06:00,050
+with its two lines aligned, and
+tighten its bolts to 10 newton meters.
+
+93
+00:06:00,120 --> 00:06:01,476
+Install the tensioner,
+
+94
+00:06:01,496 --> 00:06:05,540
+turn the engine two full turns by
+hand and check the marks again.
+
+95
+00:06:08,950 --> 00:06:13,540
+With the engine cold and at
+top dead center on compression,
+
+96
+00:06:13,560 --> 00:06:19,870
+set the valve clearance: intake, 0.05 to
+0.08 millimeters; exhaust, 0.08 to 0.12.
+
+97
+00:06:20,630 --> 00:06:22,673
+We finish with the head cover,
+
+98
+00:06:22,693 --> 00:06:26,800
+the intake manifold and the
+spark plug, at 15 newton meters.
+
+99
+00:06:26,870 --> 00:06:31,490
+Last, the flywheel cover
+plugs and the chain cover.
+
+100
+00:06:32,720 --> 00:06:40,010
+Fill with 20W-50 oil: one point two liters,
+since it's coming from a full teardown.
+
+101
+00:06:40,080 --> 00:06:43,770
+Before the first start, crank the engine
+over several times so the oil gets up top.
+
+102
+00:06:43,840 --> 00:06:48,010
+Then start it and check for
+leaks, idle and oil level.
+
+103
+00:06:48,080 --> 00:06:53,370
+One last tip: always confirm the torque
+specs in your bike's service manual.
+
+104
+00:06:53,440 --> 00:06:55,580
+If this video helped you, share it.
+
