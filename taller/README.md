@@ -14,7 +14,7 @@ Idioma: español. Calidad máxima: render crf 18, 1080p. Nada de bajar calidad.
 - No dupliques temas que ya estén en `calendario.md`.
 
 ## Voz (ElevenLabs)
-- Voz MATIUS `jU52n2bq8LoPvq1kal2C`, modelo `eleven_v4`, generations_count 1, flow `62ZOIk1OFGK5OQSMtpdl`.
+- Voz HEISON VOZ (voz clonada de Heison, la del dueño del canal) `gQtf7pRRLRMlJ6QwQrwb` — SIEMPRE esta, nunca MATIUS ni otra, modelo `eleven_v4`, generations_count 1, flow `62ZOIk1OFGK5OQSMtpdl`.
 - Antes de generar, revisa `account_get_usage`. Si quedan < 1 500 caracteres: NO generes voz; avisa al usuario y termina.
 - Nunca repitas una generación para "reintentar" (cobra doble).
 
