@@ -1,0 +1,10 @@
+import { serve, launch } from '/home/claude/motor3d/filmc/tools/lib.mjs';
+import fs from 'fs';
+const dir = process.argv[2]; const out = process.argv[3];
+const { srv, port } = await serve(); const { browser, page, errs } = await launch(640, 360);
+await page.goto(`http://127.0.0.1:${port}/${dir}/index.html?sh=0&fx=0`);
+await page.evaluate(() => window.film.ready);
+const ev = await page.evaluate(() => ({ total: film.total, events: film.events }));
+fs.writeFileSync(out, JSON.stringify(ev));
+const c = {}; ev.events.forEach((e) => c[e.k] = (c[e.k] || 0) + 1); console.log(ev.total.toFixed(2), JSON.stringify(c), errs.slice(0,3));
+await browser.close(); srv.close();

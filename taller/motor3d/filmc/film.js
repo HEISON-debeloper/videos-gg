@@ -4,6 +4,7 @@
   'use strict';
   const T = THREE, M = window.M3D, STEPS = M.STEPS, parts = M.parts;
   const Q = new URLSearchParams(location.search);
+  const DYN = Q.get('dyn') !== '0';
   const V = Q.get('v') === '1'; /* formato vertical 9:16 para TikTok, Reels y Shorts */
   const W = V ? 1080 : 1920, H = V ? 1920 : 1080, FPS = 30;
   if (V) document.body.classList.add('vert');
@@ -220,6 +221,7 @@
   const dirOf = (azDeg, el) => { const a = (azDeg * Math.PI) / 180; return [Math.sin(a) * Math.cos(el), Math.sin(el), Math.cos(a) * Math.cos(el)]; };
   const ALL = parts.map((p) => p.id);
   const camSeg = [];
+  const EV = [];
   let camStart = null;
   function poseAt(t, n) {
     let P = camStart;
@@ -246,6 +248,7 @@
     if (ang < 0.004 && mv < 0.004) return t;
     const d = dur || clamp(0.6 + 0.6 * (ang / Math.PI) * 2 + 0.25 * mv, 0.6, 1.45);
     camSeg.push({ t0: t, t1: t + d, from, to, ease: o.ease || E.io });
+    EV.push({ k: 'cam', t, d, m: Math.min(1, ang / 1.2 + mv * 0.6) });
     return t + d;
   }
   function applyCam(P) {
@@ -318,6 +321,7 @@
         p.off.add(a + 0.24, a + 0.9, 1, E.ioq);
         p.alpha.add(a + 0.58, a + 0.9, 0, E.lin);
         installed.delete(id);
+        EV.push({ k: 'out', t: a + 0.24 });
         end = Math.max(end, a + 0.92);
       });
     });
@@ -337,6 +341,7 @@
         const p = M.byId[id], a = ts + j * sg;
         p.off.add(a - 0.001, a - 0.001, 1).add(a, a + 0.78, 0, E.out);
         p.alpha.add(a, a + 0.2, 1, E.lin);
+        EV.push({ k: 'in', t: a + 0.62 });
         p.glow.add(a - 0.001, a - 0.001, 1).add(ts + (o.hold || 1.7), ts + (o.hold || 1.7) + 0.24, 0, E.ioq);
         end = Math.max(end, a + 0.8);
       });
@@ -344,8 +349,8 @@
     });
     return mark(end);
   }
-  function flash(t, ids, hold) { ids.forEach((id) => { M.byId[id].glow.add(t, t + 0.25, 1, E.out).add(t + hold, t + hold + 0.25, 0, E.ioq); }); return mark(t + hold + 0.25); }
-  function xray(t, on, d) { xr.add(t, t + (d || 0.5), on ? 1 : 0, E.ioq); return mark(t + (d || 0.5)); }
+  function flash(t, ids, hold) { EV.push({ k: 'hit', t }); ids.forEach((id) => { M.byId[id].glow.add(t, t + 0.25, 1, E.out).add(t + hold, t + hold + 0.25, 0, E.ioq); }); return mark(t + hold + 0.25); }
+  function xray(t, on, d) { EV.push({ k: 'xray', t, on: !!on }); xr.add(t, t + (d || 0.5), on ? 1 : 0, E.ioq); return mark(t + (d || 0.5)); }
   function spin(t0, t1, deg, ease) { th.add(t0, t1, deg, ease || E.io); return mark(t1); }
 
   /* rótulos */
@@ -369,9 +374,9 @@
   const CLU = ['corona', 'corona_int', 'discos_clutch', 'discos_sep', 'porta_resortes', 'resortes_clutch', 'torn_resortes'];
   const SEL = ['eje_selector', 'horq_a', 'horq_b', 'estrella', 'eje_cambios'];
   /* empuja un poco una pieza en su dirección de salida y la devuelve */
-  function nudge(ids, t0, t1, amt) { ids.forEach((id) => { const p = M.byId[id]; if (!p) return; p.off.add(t0, t0 + 0.5, amt, E.ioq).add(t1, t1 + 0.5, 0, E.ioq); }); mark(t1 + 0.5); }
+  function nudge(ids, t0, t1, amt) { EV.push({ k: 'slide', t: t0 }, { k: 'slide', t: t1 }); ids.forEach((id) => { const p = M.byId[id]; if (!p) return; p.off.add(t0, t0 + 0.5, amt, E.ioq).add(t1, t1 + 0.5, 0, E.ioq); }); mark(t1 + 0.5); }
   const HIDE = parts.filter((p) => ['clu', 'cubd'].includes(p.sys) || p.id === 'carc_der' || p.id === 'pin_primario').map((p) => p);
-  function hideRight(t0, v) { HIDE.forEach((p) => { p.alpha.add(t0, t0 + 0.6, v, E.ioq); }); }
+  function hideRight(t0, v) { EV.push({ k: 'out', t: t0 + 0.1 }); HIDE.forEach((p) => { p.alpha.add(t0, t0 + 0.6, v, E.ioq); }); }
   let TH = 0; const turn = (t0, t1, deg) => { TH += deg; spin(t0, t1, TH, E.io); };
   PLAN.s00 = function (S) {
     const p0 = fitIds(ALL, dirOf(232, 0.26), 1.06); p0.az = (232 * Math.PI) / 180;
@@ -450,6 +455,7 @@
     ban.add(t0 + 0.25, t0 + 0.6, 1, E.out).add(t1 - 0.35, t1 - 0.05, 0, E.ioq);
     hud.add(t0, t0 + 0.3, 0, E.ioq).add(t1 - 0.05, t1 + 0.35, 1, E.out);
     bans.push({ t0, small, big, sub });
+    EV.push({ k: 'ban', t: t0 + 0.25 });
   }
 
   /* arma la línea de tiempo: cada escena dura lo que su locución más lo que pida su animación */
@@ -473,6 +479,8 @@
   parts.forEach((p) => { p.off.done(); p.alpha.done(); p.glow.done(); });
   [th, xr, fade, scrim, ban, ttl, endc, hud, boomEx].forEach((k) => k.done());
   camSeg.sort((a, b) => a.t0 - b.t0);
+  th.s.forEach((g) => { if (Math.abs(g.to - g.from) > 1) EV.push({ k: 'spin', t: g.t0, d: g.t1 - g.t0, deg: Math.abs(g.to - g.from) }); });
+  endc.s.forEach((g) => { if (g.to > g.from) EV.push({ k: 'ban', t: g.t0 }); });
   cards.sort((a, b) => a.t0 - b.t0);
   cards.forEach((c, i) => {
     const nx = cards[i + 1];
@@ -486,6 +494,10 @@
     if (cards[k].t1 - c.t0 < 5.2) c.body = '';
   });
   cards.forEach((c, i) => { if (c.same) { c.body = cards[i - 1].body; } });
+  cards.forEach((c) => { if (!c.same) EV.push({ k: 'card', t: c.t0 }); });
+  EV.sort((a, b) => a.t - b.t);
+  /* dinamismo: golpes de zoom en cada resaltado y sacudida corta cuando una pieza llega a su sitio */
+  const PUNCH = EV.filter((e) => e.k === 'hit' || e.k === 'ban').map((e) => e.t), SHAKE = EV.filter((e) => e.k === 'in').map((e) => e.t);
 
   /* ---------- rótulos ---------- */
   const el = { hud: $('#hud'), card: $('#card'), kick: $('#kick'), ttl: $('#ttl'), tq: $('#tq'), tqT: $('#tqT'), body: $('#body'), prog: $('#prog'), progA: $('#progA'), progB: $('#progB'), segs: $('#segs'), scrim: $('#scrim'), ban: $('#banner'), banS: $('#banS'), banT: $('#banT'), banD: $('#banD'), title: $('#title'), endc: $('#endc'), fade: $('#fade') };
@@ -540,7 +552,17 @@
   let sig3 = '', sigC = '', sigH = '', lastBoom = null;
   const D = Math.PI / 180;
   function state(t) {
-    const P = poseAt(t);
+    const P0 = poseAt(t);
+    const P = Object.assign({}, P0);
+    if (DYN) {
+      P.az += 0.035 * Math.sin(t * 2 * Math.PI / 13) ; P.el += 0.014 * Math.sin(t * 2 * Math.PI / 9.5);
+      let k = 0;
+      for (const tp of PUNCH) { const u = t - tp; if (u < 0) break; if (u < 2.2) k = Math.max(k, u < 0.3 ? E.out(u / 0.3) : 1 - E.io((u - 0.3) / 1.9)); }
+      P.dist *= 1 - 0.075 * k;
+      let sh = 0;
+      for (const ts of SHAKE) { const u = t - ts; if (u < 0) break; if (u < 0.28) sh += Math.exp(-u / 0.07); }
+      if (sh) { sh = Math.min(sh, 1.6) * 0.0045; P.az += sh * Math.sin(t * 97); P.el += sh * 0.7 * Math.sin(t * 131 + 1); }
+    }
     applyCam(P);
     const inBoom = boom.some((b) => t >= b[0] && t < b[1]);
     const thv = th.at(t);
@@ -588,6 +610,6 @@
     seek, ready, FPS, total: TOTAL,
     scenes: scenes.map((s) => ({ id: s.id, t0: s.S.t0, t1: s.S.t1, a0: s.S.a0, dur: s.S.dur })),
     cards: cards.map((c) => ({ t0: r3(c.t0), t1: r3(c.t1), title: c.title, body: c.body ? 1 : 0, same: c.same })),
-    camSeg, renderer, scene, camera, parts, key
+    events: EV.map((e) => Object.assign({}, e, { t: r3(e.t) })), camSeg, renderer, scene, camera, parts, key
   };
 })();

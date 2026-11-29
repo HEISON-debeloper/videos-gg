@@ -22,7 +22,7 @@ for (const s of info.scenes) {
   if (fs.existsSync(fin)) continue;
   try { fs.mkdirSync(lock); } catch (e) { continue; }
   const f0 = Math.round(s.t0 * 30), n = Math.round((s.t1 - s.t0) * 30);
-  const ff = spawn('ffmpeg', ['-v', 'error', '-y', '-f', 'image2pipe', '-framerate', '30', '-c:v', 'mjpeg', '-i', '-', '-vf', VF, '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '20', '-g', '60', '-pix_fmt', 'yuv420p', '-color_range', 'tv', '-colorspace', 'bt709', '-color_primaries', 'bt709', '-color_trc', 'bt709', '-r', '30', '-video_track_timescale', '30000', tmp], { stdio: ['pipe', 'inherit', 'inherit'] });
+  const ff = spawn('ffmpeg', ['-v', 'error', '-y', '-f', 'image2pipe', '-framerate', '30', '-c:v', 'mjpeg', '-i', '-', '-vf', VF, '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '18', '-g', '60', '-pix_fmt', 'yuv420p', '-color_range', 'tv', '-colorspace', 'bt709', '-color_primaries', 'bt709', '-color_trc', 'bt709', '-r', '30', '-video_track_timescale', '30000', tmp], { stdio: ['pipe', 'inherit', 'inherit'] });
   let code = null; ff.on('exit', (c) => { code = c; });
   let last = null, uniq = 0; const t0 = Date.now();
   for (let f = 0; f < n; f++) {

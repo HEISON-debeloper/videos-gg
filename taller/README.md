@@ -24,6 +24,11 @@ script.js (escenas con marcas {x}) → audio por escena en audio/raw/<id>.mp3 �
 - Antes de renderizar todo, saca 3–4 fotogramas de prueba y míralos.
 - Servidor: `tools/lib.mjs` sirve /home/claude/motor3d (symlinks ct100, ct100film…).
 
+## Dinamismo y efectos de sonido (obligatorio en todo video nuevo)
+- film.js ya trae cámara dinámica (deriva suave, golpe de zoom en cada resaltado/título, sacudida cuando una pieza llega) y registra cada acción en `film.events`. En una carpeta de film nueva copiada de otra ya viene; si no, `python3 /home/claude/videos-gg/taller/dyn_patch.py film.js`.
+- Ritmo: escenas cortas, cámara moviéndose en cada paso, un resaltado (flash) o giro cada 2–4 s; nada quieto más de 3 s.
+- Efectos: `node /tmp/evdump.mjs <carpeta-servida> out/events.json` → `python3 tools/sfx.py out/events.json out/sfx.wav` (whoosh en cámara, golpe metálico al encajar, ding en resaltado, pop en rótulos, zumbido de engranes en giros, zap en rayos X, boom en títulos; sintetizados, no gastan créditos) → `bash tools/mezcla.sh out/narracion.m4a out/sfx.wav out/mezcla.m4a`. Usa **mezcla.m4a** (no narracion.m4a) para el video largo y para cortar el audio de los clips.
+
 ## Publicar
 - Sube los mp4 a `videos-gg/<carpeta>/` (Git LFS), usa `https://media.githubusercontent.com/media/HEISON-debeloper/videos-gg/main/<ruta>` como media en createScheduledPost. Metricool copia el archivo; después `git rm` de esos mp4 y push.
 - Miniaturas en Metricool no (canal sin verificar): se las mandas al usuario.
