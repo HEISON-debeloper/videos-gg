@@ -33,6 +33,10 @@ script.js (escenas con marcas {x}) → audio por escena en audio/raw/<id>.mp3 �
 - Por cada clip nuevo, crea también su historia: 12 s verticales, clip al centro sobre fondo difuminado, píldora naranja "HOY · 7:00 P. M." (o "HOY · 12 M · YOUTUBE" para videos largos) + título, efectos whoosh/pop/ding. Plantilla y scripts en taller/historias (ov.html → shot.mjs → build.py; copia ov.html a /home/claude/motor3d/historias/).
 - Prográmala en Metricool solo en Facebook con facebookData.type "STORY", sin texto, el mismo día del clip a las 12:00 (videos largos: 10:00 y la del clip del día a las 16:00).
 
+## Recordatorio de miniatura (cada video largo)
+- Guarda la miniatura en `videos-gg/miniaturas/<nombre>.jpg` (se queda en el repo, no se borra).
+- Crea una tarea programada de una sola vez (create_trigger con run_once_at = fecha de publicación a las 12:10, zona America/Bogota, initiation human_schedule) cuyo prompt diga: "Recordatorio de miniatura: el video '<título>' salió hoy en YouTube. Descarga https://raw.githubusercontent.com/HEISON-debeloper/videos-gg/main/miniaturas/<nombre>.jpg, envíaselo al usuario con SendUserFile y recuérdale en una línea subirla en YouTube Studio (Contenido → el video → Miniatura → Subir archivo). No hagas nada más."
+
 ## Publicar
 - Sube los mp4 a `videos-gg/<carpeta>/` (Git LFS), usa `https://media.githubusercontent.com/media/HEISON-debeloper/videos-gg/main/<ruta>` como media en createScheduledPost. Metricool copia el archivo; después `git rm` de esos mp4 y push.
 - Miniaturas en Metricool no (canal sin verificar): se las mandas al usuario.
