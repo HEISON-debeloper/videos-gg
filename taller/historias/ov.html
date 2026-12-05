@@ -1,0 +1,16 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:BC;font-weight:700;src:url(/node_modules/@fontsource/barlow-condensed/files/barlow-condensed-latin-700-normal.woff2)}
+@font-face{font-family:BC;font-weight:800;src:url(/node_modules/@fontsource/barlow-condensed/files/barlow-condensed-latin-800-normal.woff2)}
+html,body{margin:0;width:1080px;height:1920px;background:transparent;overflow:hidden}
+.top{position:absolute;left:0;right:0;top:170px;text-align:center;font-family:BC}
+.pill{display:inline-block;background:#f39a1e;color:#111;font-weight:800;font-size:58px;letter-spacing:2px;padding:10px 34px;border-radius:60px;box-shadow:0 8px 30px rgba(0,0,0,.45)}
+.t{color:#fff;font-weight:800;font-size:72px;line-height:1.02;margin:26px 70px 0;text-shadow:0 4px 18px rgba(0,0,0,.7)}
+.frame{position:absolute;left:151px;top:446px;width:778px;height:1382px;border-radius:4px;box-shadow:0 0 0 6px #f39a1e}
+.brand{position:absolute;left:0;right:0;top:1846px;text-align:center;font-family:BC;font-weight:700;font-size:40px;color:#fff;letter-spacing:3px;opacity:.9}
+.brand b{color:#f39a1e}
+</style></head><body>
+<div class="top"><div class="pill" id="p"></div><div class="t" id="t"></div></div>
+<div class="frame"></div>
+<div class="brand">EL TALLER DE <b>H</b></div>
+<script>const q=new URLSearchParams(location.search);document.getElementById('p').textContent=q.get('p');document.getElementById('t').textContent=q.get('t');</script>
+</body></html>

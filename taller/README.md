@@ -29,6 +29,10 @@ script.js (escenas con marcas {x}) → audio por escena en audio/raw/<id>.mp3 �
 - Ritmo: escenas cortas, cámara moviéndose en cada paso, un resaltado (flash) o giro cada 2–4 s; nada quieto más de 3 s.
 - Efectos: `node /tmp/evdump.mjs <carpeta-servida> out/events.json` → `python3 tools/sfx.py out/events.json out/sfx.wav` (whoosh en cámara, golpe metálico al encajar, ding en resaltado, pop en rótulos, zumbido de engranes en giros, zap en rayos X, boom en títulos; sintetizados, no gastan créditos) → `bash tools/mezcla.sh out/narracion.m4a out/sfx.wav out/mezcla.m4a`. Usa **mezcla.m4a** (no narracion.m4a) para el video largo y para cortar el audio de los clips.
 
+## Historias de Facebook (una por cada video programado)
+- Por cada clip nuevo, crea también su historia: 12 s verticales, clip al centro sobre fondo difuminado, píldora naranja "HOY · 7:00 P. M." (o "HOY · 12 M · YOUTUBE" para videos largos) + título, efectos whoosh/pop/ding. Plantilla y scripts en taller/historias (ov.html → shot.mjs → build.py; copia ov.html a /home/claude/motor3d/historias/).
+- Prográmala en Metricool solo en Facebook con facebookData.type "STORY", sin texto, el mismo día del clip a las 12:00 (videos largos: 10:00 y la del clip del día a las 16:00).
+
 ## Publicar
 - Sube los mp4 a `videos-gg/<carpeta>/` (Git LFS), usa `https://media.githubusercontent.com/media/HEISON-debeloper/videos-gg/main/<ruta>` como media en createScheduledPost. Metricool copia el archivo; después `git rm` de esos mp4 y push.
 - Miniaturas en Metricool no (canal sin verificar): se las mandas al usuario.
