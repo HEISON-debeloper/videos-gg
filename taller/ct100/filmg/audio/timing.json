@@ -1,0 +1,87 @@
+{
+ "s00": {
+  "dur": 9.6,
+  "marks": {
+   "x": 2.88,
+   "y": 6.0
+  },
+  "ratio": 1.0,
+  "asr": "El piñón de la boxer tiene solo catorce dientes y el sprocket de la rueda es mucho más grande. Esa diferencia es la que le da fuerza a la moto para arrancar.",
+  "first": 0.0
+ },
+ "s01": {
+  "dur": 8.24,
+  "marks": {
+   "a": 0.0,
+   "b": 2.32,
+   "c": 4.48,
+   "d": 5.2
+  },
+  "ratio": 1.0,
+  "asr": "El kit de arrastre son tres piezas, el pinón que sale del motor, la cadena y el sprocket, atornillado a la rueda trasera.",
+  "first": 0.0
+ },
+ "s02": {
+  "dur": 12.56,
+  "marks": {
+   "a": 0.0,
+   "b": 2.88,
+   "c": 9.44
+  },
+  "ratio": 0.997,
+  "asr": "El motor gira rápido pero con poca fuerza. Como el sprocket es más grande, por cada vuelta de la rueda el pino tiene que dar más de tres vueltas. Se pierde velocidad, pero la rueda gana fuerza.",
+  "first": 0.0
+ },
+ "s03": {
+  "dur": 12.72,
+  "marks": {
+   "a": 0.0,
+   "b": 2.48,
+   "c": 8.64
+  },
+  "ratio": 0.944,
+  "asr": "Y pinón de 14 o de 15. Con un diente más, la rueda avanza más por cada vuelta del motor. La moto corre más en cada cambio, pero arranca con menos fuerza, sobre todo con pasajero o en subida.",
+  "first": 0.0
+ },
+ "s04": {
+  "dur": 10.08,
+  "marks": {
+   "a": 0.0,
+   "b": 2.64,
+   "c": 5.84
+  },
+  "ratio": 1.0,
+  "asr": "La cadena es la que trabaja más duro. Debe tener un poco de juego, el que indica el manual, con los tensores parejos a los dos lados para que la rueda quede alineada.",
+  "first": 0.0
+ },
+ "s05": {
+  "dur": 6.0,
+  "marks": {
+   "a": 0.0,
+   "b": 2.56
+  },
+  "ratio": 1.0,
+  "asr": "Si la desarmas, fíjate en la unión. La parte cerrada del clip va hacia donde avanza la cadena.",
+  "first": 0.0
+ },
+ "s06": {
+  "dur": 8.08,
+  "marks": {
+   "a": 0.0,
+   "b": 3.76
+  },
+  "ratio": 0.969,
+  "asr": "Y cuando el kit se gasta, se cambian las tres piezas. Una cadena nueva sobre un piñón gastado se acaba mucho más rápido.",
+  "first": 0.0
+ },
+ "s07": {
+  "dur": 6.32,
+  "marks": {
+   "a": 0.0,
+   "b": 2.32
+  },
+  "ratio": 1.0,
+  "asr": "Así mueve la boxer su rueda trasera. Ármala en 3D, gratis. El enlace está en la descripción.",
+  "first": 0.0
+ }
+}
