@@ -20,3 +20,11 @@
 - Diferencias Nitro 151 vs. Boxer CT100 (cilindrada, caja, primaria).
 
 - Nota: el sprocket trasero es de 47 dientes según el catálogo Auteco y 43 según la ficha internacional de Bajaj; no decir el número en voz sin confirmarlo.
+
+## Hechos el 5 dic (tanda 2, temas que más pegan según vidIQ)
+- ~~Por qué acelerar al bajar de cambio (Nitro)~~ · ~~Motor sin aceite / por dónde viaja (Boxer)~~ · ~~Moto sin chispa: bujía, bobina, plato o CDI (Boxer)~~ · ~~No da marcha con el botón (Nitro)~~ · ~~Qué dice el color del humo (Boxer)~~
+
+## Siguiente moto: TVS Raider 125
+- Por qué: ~111 mil búsquedas/mes (11,4 mil en Colombia, vidIQ). La ensambla Auteco en Cartagena.
+- Datos oficiales (tvsmotor.com): 124,76 cc, un cilindro, 3 válvulas, refrigerada por aire y aceite, 12,73 HP a 8000 rpm, 120 kg, tanque 10 L; versión FI con inyección, 5 cambios. (La ficha LATAM 2022 de Autocar daba 11,4 hp a 7500 rpm: confirmar con el catálogo de Auteco antes de decir números en voz).
+- Falta: catálogo de partes de Auteco (despiece con referencias) para armar el modelo 3D como el de la Nitro y la Boxer. Es un proyecto de varios días; empezar por el motor.
