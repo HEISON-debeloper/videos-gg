@@ -17,3 +17,6 @@
 | 5 dic 2026 | Boxer CT100: kit de arrastre (piñón 14, cadena 428, sprocket; relación final; piñón 14 vs 15; juego, tensores, unión; kit completo) — **tanda 2** (ct100/filmg, musica_taller desde 20 s, gancho "¿Por qué el piñón es tan pequeño?") | largo (mié 9 dic 12:00) + 2 clips + 3 historias | 9 dic; clips 3 y 4 ene 19:00 |
 | 5 dic 2026 | Nitro 151 R: por qué acelerar al bajar de cambio — **tanda 2** (motor3d/filmr, gancho "¿Por qué los que saben aceleran…?") | largo (vie 11 dic 12:00) + 2 clips + 3 historias | 11 dic; clips 12 y 13 dic 13:00 |
 | 5 dic 2026 | Boxer CT100: motor sin aceite (por dónde viaja el aceite) — **tanda 2** (ct100/filma) | largo (lun 14 dic 12:00) + 2 clips + 3 historias | 14 dic; clips 15 y 17 dic 13:00 |
+| 5 dic 2026 | Boxer CT100: moto sin chispa (bujía, cable, bobina, plato, CDI) — **tanda 2** (ct100/filmb) | largo (vie 18 dic 12:00) + 2 clips + 3 historias | 18 dic; clips 19 y 20 dic 13:00 |
+| 5 dic 2026 | Nitro 151 R: no da marcha con el botón (arranque eléctrico) — **tanda 2** (motor3d/filmm) | largo (lun 21 dic 12:00) + 2 clips + 3 historias | 21 dic; clips 22 y 24 dic 13:00 |
+| 5 dic 2026 | Boxer CT100: qué dice el color del humo — **tanda 2** (ct100/filmh) | largo (lun 28 dic 12:00) + 2 clips + 3 historias | 28 dic; clips 29 y 31 dic 13:00 |
