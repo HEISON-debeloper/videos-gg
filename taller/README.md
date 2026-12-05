@@ -45,8 +45,15 @@ Biblioteca de sonidos: taller/sonidos (whoosh, clank, ding, pop, gears, zap, boo
 - Por cada clip nuevo, crea también su historia: 12 s verticales, clip al centro sobre fondo difuminado, píldora naranja "HOY · 7:00 P. M." (o "HOY · 12 M · YOUTUBE" para videos largos) + título, efectos whoosh/pop/ding. Plantilla y scripts en taller/historias (ov.html → shot.mjs → build.py; copia ov.html a /home/claude/motor3d/historias/).
 - Prográmala en Metricool solo en Facebook con facebookData.type "STORY", sin texto, el mismo día del clip a las 12:00 (videos largos: 10:00 y la del clip del día a las 16:00).
 
+## Estadísticas (vidIQ + Metricool)
+- YouTube: vidIQ (conector conectado). Canal El taller de H = `UCaykcmghnXOiQgQtRfdDJEQ`. Números públicos: `vidiq_channel_stats` (5 créditos vidIQ). Si `vidiq_user_channels` ya lista el canal (el usuario autorizó), usa también `vidiq_channel_analytics` (retención, fuentes de tráfico) y `vidiq_youtube_channel_audit` (1 vez por semana máx).
+- Instagram, TikTok, Facebook: Metricool getAnalyticsDataByMetrics (IGRE02/23/11/10/30, TKPO02/07/08, FBRE02/10/08). Llegan con 1 día de atraso.
+- Cada LUNES manda al usuario un resumen corto: suscriptores YouTube, vistas por red en la semana, el mejor y el peor video, y una conclusión práctica para la siguiente tanda.
+- Para escoger temas: `vidiq_keyword_research` / `vidiq_outliers` en español (motos, mecánica) antes de cada video largo.
+
 ## Recordatorio de miniatura (cada video largo)
 - Guarda la miniatura en `videos-gg/miniaturas/<nombre>.jpg` (se queda en el repo, no se borra).
+- Si vidIQ tiene el canal autorizado (`vidiq_user_channels` lo lista), en vez del recordatorio sube la miniatura sola el día de publicación con `vidiq_update_video_thumbnail` (crea la tarea de una vez para ese día y que haga la subida y avise). Si no, recordatorio:
 - Crea una tarea programada de una sola vez (create_trigger con run_once_at = fecha de publicación a las 12:10, zona America/Bogota, initiation human_schedule) cuyo prompt diga: "Recordatorio de miniatura: el video '<título>' salió hoy en YouTube. Descarga https://raw.githubusercontent.com/HEISON-debeloper/videos-gg/main/miniaturas/<nombre>.jpg, envíaselo al usuario con SendUserFile y recuérdale en una línea subirla en YouTube Studio (Contenido → el video → Miniatura → Subir archivo). No hagas nada más."
 
 ## Publicar
