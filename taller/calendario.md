@@ -13,3 +13,5 @@
 | 29 nov 2026 | Clip: pedal y selector de cambios | clip | 31 dic 19:00 |
 | 4 dic 2026 | Boxer CT100: así enciende (volante, CDI, bobina, bujía) — voz de Heison, dinámico con efectos | largo (lun 7 dic 12:00) + 2 clips | 7 dic; clips 1 y 2 ene 19:00 |
 | 4 dic 2026 | Historias de Facebook para todo diciembre | historias | 5–31 dic |
+| (desde el 5 dic: **tanda 2** — efectos reales sfx2, música + −14 LUFS con mezcla2, gancho de 4 s) | | | |
+| 5 dic 2026 | Boxer CT100: kit de arrastre (piñón 14, cadena 428, sprocket; relación final; piñón 14 vs 15; juego, tensores, unión; kit completo) — **tanda 2** (ct100/filmg, musica_taller desde 20 s, gancho "¿Por qué el piñón es tan pequeño?") | largo (mié 9 dic 12:00) + 2 clips + 3 historias | 9 dic; clips 3 y 4 ene 19:00 |
