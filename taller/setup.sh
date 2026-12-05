@@ -15,7 +15,8 @@ ln -sfn /home/claude/ct100/site /home/claude/motor3d/ct100
 ln -sfn /home/claude/ct100/film /home/claude/motor3d/ct100film
 ln -sfn /home/claude/ct100/filmd /home/claude/motor3d/ct100filmd
 ln -sfn /home/claude/ct100/filmf /home/claude/motor3d/ct100filmf
-for d in /home/claude/motor3d/film /home/claude/motor3d/filmc /home/claude/ct100/film /home/claude/ct100/filmd /home/claude/ct100/filmf; do
+ln -sfn /home/claude/ct100/filme /home/claude/motor3d/ct100filme
+for d in /home/claude/motor3d/film /home/claude/motor3d/filmc /home/claude/ct100/film /home/claude/ct100/filmd /home/claude/ct100/filmf /home/claude/ct100/filme; do
   mkdir -p $d/out/scenes $d/out/clips $d/audio/raw
 done
 

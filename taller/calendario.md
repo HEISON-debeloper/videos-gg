@@ -10,3 +10,5 @@
 | 29 nov 2026 | Clip: cómo funciona el clutch | clip | 28 dic 19:00 |
 | 29 nov 2026 | Clip: cómo cambia la caja (toma constante) | clip | 29 dic 19:00 |
 | 29 nov 2026 | Clip: pedal y selector de cambios | clip | 31 dic 19:00 |
+| 4 dic 2026 | Boxer CT100: así enciende (volante, CDI, bobina, bujía) — voz de Heison, dinámico con efectos | largo (lun 7 dic 12:00) + 2 clips | 7 dic; clips 1 y 2 ene 19:00 |
+| 4 dic 2026 | Historias de Facebook para todo diciembre | historias | 5–31 dic |

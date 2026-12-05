@@ -3,7 +3,7 @@
 ## Videos largos
 - Puesta a tiempo y calibración de válvulas: Nitro vs. Boxer.
 - Lubricación: por dónde viaja el aceite (bomba, filtro centrífugo).
-- Sistema eléctrico: magneto, CDI, bobina, regulador.
+- ~~Sistema eléctrico: magneto, CDI, bobina, regulador.~~ (hecho: ct100/filme)
 - Frenos de tambor de la Boxer: cómo funcionan y cómo se ajustan.
 - Kit de arrastre: piñón, cadena y corona; relación final.
 - Próxima moto (necesita aprobación del usuario antes de modelar): AKT NKD 125.

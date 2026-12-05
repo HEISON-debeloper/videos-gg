@@ -10,7 +10,7 @@ Idioma: español. Calidad máxima: render crf 18, 1080p. Nada de bajar calidad.
 ## Qué hacer en cada corrida
 - Revisa en Metricool (blogId 8439292, zona America/Bogota) con getScheduledPosts los próximos 21 días.
 - **Cada día:** crea 1 clip vertical nuevo (30–55 s) con guion propio, narrado, y prográmalo a las 19:00 del siguiente día libre (Facebook REEL, Instagram REEL, TikTok, YouTube short; misma estructura de texto que los clips anteriores: gancho, explicación, "Arma el motor en 3D, gratis 👉 <url> (link en el perfil)", "Video completo en YouTube: El taller de H", 5 hashtags).
-- **Lunes:** si quedan ≥ 6 000 caracteres de voz, en vez del clip prepara el video largo de la semana (1,5–2,5 min, con capítulos) para el miércoles 12:00 (YouTube video + Facebook POST) y 2–3 clips sacados de él. Haz su miniatura (plantillas `ct100/film/out/thumb*.html`, `/tmp/thshot.mjs`) y súbela a Drive/envíala al usuario con SendUserMessage.
+- **3 videos largos por semana: lunes, miércoles y viernes a las 12:00** (YouTube video + Facebook POST con título, descripción y capítulos). En las corridas de **sábado, lunes y miércoles**, si quedan ≥ 6 000 caracteres, en vez del clip suelto crea un video largo nuevo (1–2,5 min) para el siguiente lunes/miércoles/viernes libre a las 12:00, con 2–3 clips cortados de él (sin gastar voz extra) en los siguientes días libres a las 19:00. Ejemplo completo: ct100/filme (encendido de la Boxer). Haz su miniatura (plantillas `ct100/film/out/thumb*.html`, `/tmp/thshot.mjs`) y súbela a Drive/envíala al usuario con SendUserMessage.
 - No dupliques temas que ya estén en `calendario.md`.
 
 ## Voz (ElevenLabs)

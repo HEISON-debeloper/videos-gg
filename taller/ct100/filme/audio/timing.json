@@ -1,0 +1,74 @@
+{
+ "s00": {
+  "dur": 7.68,
+  "marks": {
+   "x": 2.4,
+   "y": 5.68
+  },
+  "ratio": 0.945,
+  "asr": "Esta es la Boxer CT-100. Hoy vamos a ver cómo hace la chispa que enciende el motor, desde el volante hasta la agujía.",
+  "first": 0.0
+ },
+ "s01": {
+  "dur": 11.84,
+  "marks": {
+   "a": 0.0,
+   "b": 4.96,
+   "c": 8.4
+  },
+  "ratio": 1.0,
+  "asr": "Todo empieza en el volante. Va pegado al cigüeñal y por dentro tiene imanes. Al girar, esos imanes pasan frente a las bobinas del plato y generan corriente alterna. Es un pequeño generador.",
+  "first": 0.0
+ },
+ "s02": {
+  "dur": 13.68,
+  "marks": {
+   "a": 0.0,
+   "b": 4.4
+  },
+  "ratio": 1.0,
+  "asr": "En el mismo plato hay una bobina pequeña, la bobina pulsora. Cada vez que una saliente del volante pasa frente a ella, le manda una señal al CDI. Así el CDI sabe en qué posición va el pistón.",
+  "first": 0.0
+ },
+ "s03": {
+  "dur": 7.2,
+  "marks": {
+   "a": 0.0,
+   "b": 3.12
+  },
+  "ratio": 1.0,
+  "asr": "El CDI guarda energía en un condensador. Cuando llega la señal, la descarga de golpe en la bobina de alta.",
+  "first": 0.0
+ },
+ "s04": {
+  "dur": 10.88,
+  "marks": {
+   "a": 0.0,
+   "b": 3.44,
+   "c": 5.84
+  },
+  "ratio": 0.996,
+  "asr": "La bobina de alta sube ese voltaje a miles de voltios y lo manda por el cable hasta la ujía. Salta la chispa justo antes de que el pistón llegue arriba, al final de la compresión.",
+  "first": 0.0
+ },
+ "s05": {
+  "dur": 7.76,
+  "marks": {
+   "a": 0.0,
+   "b": 2.4
+  },
+  "ratio": 1.0,
+  "asr": "La corriente que sobra va al regulador que la controla para alimentar las luces, el pito y las direccionales sin dañarlos.",
+  "first": 0.0
+ },
+ "s06": {
+  "dur": 9.28,
+  "marks": {
+   "a": 0.0,
+   "b": 2.88
+  },
+  "ratio": 1.0,
+  "asr": "Y todo esto pasa miles de veces por minuto. Así enciende la boxer. Ármala y mírala por dentro en 3D. El enlace está en la descripción.",
+  "first": 0.0
+ }
+}
