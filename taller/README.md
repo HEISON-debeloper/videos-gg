@@ -24,6 +24,18 @@ script.js (escenas con marcas {x}) → audio por escena en audio/raw/<id>.mp3 �
 - Antes de renderizar todo, saca 3–4 fotogramas de prueba y míralos.
 - Servidor: `tools/lib.mjs` sirve /home/claude/motor3d (symlinks ct100, ct100film…).
 
+## TANDAS DE MEJORA (el usuario quiere que cada tanda nueva se vea más profesional; NO tocar videos ya programados)
+Lleva en `calendario.md` la tanda de cada video. Cada semana (lunes) sube a la siguiente tanda y aplica TODO lo de las anteriores.
+- **Tanda 1 (hasta 4 dic):** cámara dinámica + efectos sintetizados.
+- **Tanda 2 (desde 5 dic) — sonido profesional + marca:**
+  - Efectos con sonidos reales de ElevenLabs: `python3 taller/sonidos/sfx2.py out/events.json out/sfx.wav` (reemplaza a sfx.py).
+  - Música de fondo (ElevenLabs Music, instrumental, uso comercial) que baja sola cuando habla la voz, y volumen final de YouTube −14 LUFS: `bash taller/sonidos/mezcla2.sh out/narracion.m4a out/sfx.wav out/mezcla.m4a musica_tech|musica_taller <seg_inicio>` (alterna las pistas y el segundo de inicio entre videos para que no suenen igual).
+  - Intro de marca de 3 s (engranaje + "EL TALLER DE H" + sonido) SOLO en videos largos horizontales: `bash taller/sonidos/con_intro.sh video.mp4 final.mp4`. Los capítulos se corren +3 s. Los clips verticales NO llevan intro (el gancho va de una).
+- **Tanda 3 (desde 14 dic) — gancho cinematográfico:** primeros 3–5 s de cada video largo con una toma de apertura generada en ElevenLabs (creative_generate_video, ~5 s, motor/moto genérica sin marcas ni logos, que no muestre datos técnicos falsos) + pregunta gancho en pantalla ("¿Sabes por qué…?"). Pide estimate_only antes; máx. 1 toma por video. Subtítulos de clips palabra por palabra resaltada (estilo karaoke).
+- **Tanda 4 (desde 21 dic) — gráficos de datos:** rótulos animados con cifras (relaciones de caja, rpm, voltajes) como barras/contadores; cámara lenta en el momento clave (chispa, cambio de marcha); pantalla final de 8 s con "Suscríbete" y espacio para las pantallas finales de YouTube.
+- **Tanda 5 (desde 28 dic):** revisa qué videos tuvieron más vistas/retención en Metricool (getAnalyticsDataByMetrics) y aplica lo que mejor funcionó (duración, tipo de gancho, horario). Propón al usuario la siguiente mejora.
+Biblioteca de sonidos: taller/sonidos (whoosh, clank, ding, pop, gears, zap, boom, riser, slide, ratchet, musica_tech, musica_taller). Si falta un sonido, genéralo UNA vez con ElevenLabs (node_type sfx, eleven_text_to_sound_v3, ~17 créditos) y guárdalo ahí.
+
 ## Dinamismo y efectos de sonido (obligatorio en todo video nuevo)
 - film.js ya trae cámara dinámica (deriva suave, golpe de zoom en cada resaltado/título, sacudida cuando una pieza llega) y registra cada acción en `film.events`. En una carpeta de film nueva copiada de otra ya viene; si no, `python3 /home/claude/videos-gg/taller/dyn_patch.py film.js`.
 - Ritmo: escenas cortas, cámara moviéndose en cada paso, un resaltado (flash) o giro cada 2–4 s; nada quieto más de 3 s.

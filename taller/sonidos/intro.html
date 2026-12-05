@@ -1,0 +1,31 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:BC;font-weight:700;src:url(/node_modules/@fontsource/barlow-condensed/files/barlow-condensed-latin-700-normal.woff2)}
+@font-face{font-family:BC;font-weight:800;src:url(/node_modules/@fontsource/barlow-condensed/files/barlow-condensed-latin-800-normal.woff2)}
+@font-face{font-family:BC;font-weight:500;src:url(/node_modules/@fontsource/barlow-condensed/files/barlow-condensed-latin-500-normal.woff2)}
+html,body{margin:0;width:100vw;height:100vh;overflow:hidden;background:radial-gradient(ellipse at 50% 45%,#2a313b 0%,#14181e 60%,#0b0d10 100%);font-family:BC}
+#c{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);text-align:center}
+#g{width:220px;height:220px;display:block;margin:0 auto 10px}
+#t{font-weight:800;font-size:150px;letter-spacing:6px;color:#fff;line-height:1;white-space:nowrap}
+#t b{color:#ff9f1c}
+#l{height:8px;background:#ff9f1c;margin:22px auto 18px;width:0}
+#s{font-weight:500;font-size:46px;letter-spacing:10px;color:#c9d1db;text-transform:uppercase}
+#fl{position:absolute;inset:0;background:#fff;opacity:0}
+body.v #t{font-size:118px} body.v #s{font-size:36px;letter-spacing:6px}
+</style></head><body>
+<div id="c"><svg id="g" viewBox="-110 -110 220 220"><g id="gg" fill="none" stroke="#ff9f1c" stroke-width="14"><circle r="58"/><circle r="22" fill="#ff9f1c" stroke="none"/></g><g id="teeth" fill="#ff9f1c"></g></svg>
+<div id="t">EL TALLER DE <b>H</b></div><div id="l"></div><div id="s">Mecánica de motos en 3D</div></div><div id="fl"></div>
+<script>
+const q=new URLSearchParams(location.search); if(q.get('v')==='1')document.body.classList.add('v');
+const T=document.getElementById('teeth'); for(let i=0;i<10;i++){const r=document.createElementNS('http://www.w3.org/2000/svg','rect');r.setAttribute('x',-11);r.setAttribute('y',-92);r.setAttribute('width',22);r.setAttribute('height',30);r.setAttribute('rx',4);r.setAttribute('transform','rotate('+i*36+')');T.appendChild(r);}
+const cl=(v,a,b)=>Math.max(a,Math.min(b,v)), eo=u=>1-Math.pow(1-u,3), E=(t,a,b)=>eo(cl((t-a)/(b-a),0,1));
+window.seek=function(t){
+ const g=document.getElementById('g'); const sg=E(t,0.15,0.9);
+ g.style.opacity=sg; g.style.transform=`scale(${0.4+0.6*sg}) rotate(${(1-sg)*-180+t*40}deg)`;
+ const st=E(t,0.85,1.25); const tt=document.getElementById('t'); tt.style.opacity=st; tt.style.transform=`translateY(${(1-st)*60}px) scale(${1.15-0.15*st})`;
+ document.getElementById('l').style.width=(E(t,1.1,1.6)*620)+'px';
+ const ss=E(t,1.35,1.8); const s=document.getElementById('s'); s.style.opacity=ss; s.style.transform=`translateY(${(1-ss)*20}px)`;
+ const f=t>1.0&&t<1.25?(1-(t-1.0)/0.25)*0.35:0; document.getElementById('fl').style.opacity=f;
+ const out=E(t,2.4,2.9); document.getElementById('c').style.opacity=1-out;
+};
+seek(0);
+</script></body></html>

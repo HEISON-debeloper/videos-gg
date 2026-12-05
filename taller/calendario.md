@@ -2,6 +2,7 @@
 
 | Creado | Tema | Formato | Sale |
 |---|---|---|---|
+| (todo lo de abajo hasta el 4 dic es **tanda 1**) | | | |
 | nov 2026 | Motor Nitro 151 R: armado completo | largo + clips | ya publicado / nov–dic |
 | nov 2026 | Boxer CT100: armado completo (motor + chasis) | largo + clips | dic |
 | nov 2026 | Boxer CT100: desarme | largo (mié 16 dic) + clips | dic |
