@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Motor Nitro 151 R · no da marcha</title>
+<style>
+@font-face { font-family: "Barlow"; font-weight: 400; src: url("/node_modules/@fontsource/barlow/files/barlow-latin-400-normal.woff2") format("woff2"); }
+@font-face { font-family: "Barlow"; font-weight: 500; src: url("/node_modules/@fontsource/barlow/files/barlow-latin-500-normal.woff2") format("woff2"); }
+@font-face { font-family: "Barlow"; font-weight: 600; src: url("/node_modules/@fontsource/barlow/files/barlow-latin-600-normal.woff2") format("woff2"); }
+@font-face { font-family: "Barlow Condensed"; font-weight: 500; src: url("/node_modules/@fontsource/barlow-condensed/files/barlow-condensed-latin-500-normal.woff2") format("woff2"); }
+@font-face { font-family: "Barlow Condensed"; font-weight: 600; src: url("/node_modules/@fontsource/barlow-condensed/files/barlow-condensed-latin-600-normal.woff2") format("woff2"); }
+@font-face { font-family: "Barlow Condensed"; font-weight: 700; src: url("/node_modules/@fontsource/barlow-condensed/files/barlow-condensed-latin-700-normal.woff2") format("woff2"); }
+:root {
+  /* Taller de noche, igual que la app: grafito azulado, acero frío y un solo acento ámbar.
+     Cuadro 16:9: columna de texto a la izquierda, el motor ocupa los dos tercios de la derecha. */
+  --bg: #12151a;
+  --ink: #f0f3f7;
+  --ink-2: #b4bcc8;
+  --steel: #7f8fa1;
+  --line: #3a4350;
+  --accent: #ffa02e;
+  --accent-ink: #1c1203;
+  --font-d: "Barlow Condensed", "Arial Narrow", sans-serif;
+  --font-b: "Barlow", Arial, sans-serif;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; width: 1920px; height: 1080px; overflow: hidden; background: var(--bg); color: var(--ink); font: 400 31px/1.34 var(--font-b); -webkit-font-smoothing: antialiased; }
+#stage { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; overflow: hidden; background: radial-gradient(64% 80% at 67% 44%, #48525f 0%, #2b323c 46%, #14171c 100%); }
+#gl { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; display: block; }
+#shade { position: absolute; left: 0; top: 0; width: 860px; height: 1080px; background: linear-gradient(90deg, rgba(12, 14, 18, 0.94) 0%, rgba(12, 14, 18, 0.8) 42%, rgba(12, 14, 18, 0) 100%); }
+
+#brand { position: absolute; left: 84px; top: 62px; }
+#brand b { display: block; font: 700 38px/1 var(--font-d); letter-spacing: 0.08em; text-transform: uppercase; }
+#brand b i { font-style: normal; color: var(--accent); }
+#brand span { display: block; margin-top: 10px; font: 500 24px/1 var(--font-b); color: var(--steel); letter-spacing: 0.02em; }
+#brand::after { content: ""; display: block; width: 64px; height: 4px; margin-top: 22px; background: var(--accent); }
+
+#card { position: absolute; left: 84px; bottom: 178px; width: 610px; }
+#kick { font: 600 29px/1.1 var(--font-d); letter-spacing: 0.14em; text-transform: uppercase; color: var(--accent); }
+#ttl { margin: 14px 0 0; font: 700 74px/0.98 var(--font-d); letter-spacing: 0.005em; text-wrap: balance; }
+#tq { display: inline-flex; align-items: flex-start; gap: 12px; margin-top: 26px; padding: 11px 18px 12px 14px; border-radius: 10px; background: var(--accent); color: var(--accent-ink); font: 600 31px/1.16 var(--font-b); }
+#tq svg { flex: none; width: 30px; height: 30px; margin-top: 3px; stroke: currentColor; fill: none; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
+#body { margin: 24px 0 0; color: var(--ink-2); text-wrap: pretty; }
+#card [hidden] { display: none; }
+
+#prog { position: absolute; left: 84px; bottom: 76px; width: 610px; }
+#progL { display: flex; justify-content: space-between; font: 600 25px/1 var(--font-d); letter-spacing: 0.14em; text-transform: uppercase; color: var(--ink-2); }
+#progL b { font-weight: 600; color: var(--ink); }
+#segs { display: flex; gap: 7px; margin-top: 14px; }
+#segs i { flex: 1 1 0; height: 7px; border-radius: 4px; background: rgba(255, 255, 255, 0.14); overflow: hidden; }
+#segs u { display: block; height: 100%; background: var(--accent); }
+
+#foot { position: absolute; right: 44px; bottom: 30px; font: 500 21px/1 var(--font-b); color: rgba(210, 218, 228, 0.5); letter-spacing: 0.02em; }
+
+/* portada, cierre y separadores de capítulo */
+#scrim { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; background: #0b0d11; opacity: 0; }
+#banner { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; display: flex; flex-direction: column; align-items: center; justify-content: center; opacity: 0; text-align: center; }
+#banS { font: 600 34px/1 var(--font-d); letter-spacing: 0.3em; text-transform: uppercase; color: var(--accent); }
+#banT { margin-top: 22px; font: 700 190px/0.9 var(--font-d); letter-spacing: 0.04em; text-transform: uppercase; }
+#banD { margin-top: 30px; font: 500 36px/1.2 var(--font-b); color: var(--ink-2); }
+#title { position: absolute; left: 84px; bottom: 150px; width: 700px; opacity: 0; }
+#title small { display: block; font: 600 30px/1 var(--font-d); letter-spacing: 0.22em; text-transform: uppercase; color: var(--accent); }
+#title b { display: block; margin-top: 18px; font: 700 132px/0.9 var(--font-d); letter-spacing: 0.01em; text-transform: uppercase; }
+#title b i { font-style: normal; color: var(--accent); }
+#title span { display: block; margin-top: 30px; font: 500 38px/1.22 var(--font-b); color: var(--ink-2); }
+#endc { position: absolute; left: 84px; bottom: 150px; width: 660px; opacity: 0; }
+#endc small { display: block; font: 600 29px/1 var(--font-d); letter-spacing: 0.2em; text-transform: uppercase; color: var(--accent); }
+#endc b { display: block; margin-top: 18px; font: 700 80px/0.98 var(--font-d); text-wrap: balance; }
+#endc p { margin: 28px 0 0; font: 400 27px/1.36 var(--font-b); color: var(--ink-2); }
+#fade { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; background: #07080a; opacity: 0; }
+
+/* ---------- vertical 9:16 ---------- */
+body.vert, body.vert #stage, body.vert #gl, body.vert #scrim, body.vert #banner, body.vert #fade { width: 1080px; height: 1920px; }
+html:has(body.vert) { width: 1080px; height: 1920px; }
+body.vert #stage { background: radial-gradient(90% 60% at 50% 40%, #48525f 0%, #2b323c 46%, #14171c 100%); }
+body.vert #shade { width: 1080px; height: 1920px; background: linear-gradient(0deg, rgba(12,14,18,0.96) 0%, rgba(12,14,18,0.82) 24%, rgba(12,14,18,0) 40%), linear-gradient(180deg, rgba(12,14,18,0.7) 0%, rgba(12,14,18,0) 12%); }
+body.vert #brand { left: 64px; top: 92px; }
+body.vert #card { left: 64px; right: 64px; width: auto; bottom: 120px; }
+body.vert #ttl { font-size: 70px; }
+body.vert #body, body.vert #prog { display: none !important; }
+body.vert #foot { right: 40px; bottom: 44px; font-size: 19px; }
+body.vert #title, body.vert #endc { left: 64px; width: 950px; bottom: 90px; }
+body.vert #title b { font-size: 108px; }
+body.vert #title span { margin-top: 18px; font-size: 32px; }
+body.vert #endc b { font-size: 60px; }
+body.vert #endc p { font-size: 24px; margin-top: 16px; }
+body.vert #banT { font-size: 150px; }
+#cap { display: none; }
+body.vert #cap { display: block; position: absolute; left: 50px; right: 50px; top: 1330px; text-align: center; font: 700 54px/1.18 var(--font-b); color: #fff; text-shadow: 0 3px 14px rgba(0,0,0,0.85); text-wrap: balance; }
+body.vert #cap span { background: rgba(10,12,16,0.62); padding: 4px 14px; border-radius: 10px; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+</style>
+</head>
+<body>
+<div id="stage">
+  <canvas id="gl" width="1920" height="1080"></canvas>
+  <div id="shade"></div>
+  <div id="hud">
+    <div id="brand"><b>Motor <i>Nitro 151 R</i></b><span>No da marcha · 3D</span></div>
+    <div id="card">
+      <div id="kick"></div>
+      <h1 id="ttl"></h1>
+      <div id="tq" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.2L3 17.8V21h3.2l6.3-6.3a4 4 0 0 0 5.2-5.4l-2.6 2.6-2.4-.6-.6-2.4z"/></svg><span id="tqT"></span></div>
+      <p id="body" hidden></p>
+    </div>
+    <div id="prog"><div id="progL"><b id="progA"></b><span id="progB"></span></div><div id="segs"></div></div>
+    <div id="foot">Modelo 3D didáctico · formas y posiciones aproximadas</div>
+  </div>
+  <div id="title"><small>Victory · Auteco</small><b>Motor<br><i>Nitro 151 R</i></b><span>¿Por qué no da marcha?</span></div>
+  <div id="endc"><small>Un último consejo</small><b>Confirma siempre los aprietes con el manual de servicio de tu moto</b><p>Aprietes y holguras: manuales de servicio de Auteco para motores de esta familia. Piezas: catálogo de partes de la Nitro 151 R. El modelo 3D es didáctico: formas y posiciones aproximadas.</p></div>
+  <div id="scrim"></div>
+  <div id="banner"><div id="banS"></div><div id="banT"></div><div id="banD"></div></div>
+  <div id="cap"><span></span></div>
+  <div id="fade"></div>
+</div>
+<script src="/node_modules/three/build/three.min.js"></script>
+<script src="/node_modules/three/examples/js/shaders/FXAAShader.js"></script>
+<script src="/site/js/geo.js"></script>
+<script src="/site/js/model1.js"></script>
+<script src="/site/js/model2.js"></script>
+<script src="/site/js/model3.js"></script>
+<script src="/site/js/steps.js"></script>
+<script src="/filmm/script.js"></script>
+<script src="/filmm/timing.js"></script>
+<script src="/filmm/film.js"></script>
+<script src="/filmm/caps.js"></script>
+<script src="/filmm/vert.js"></script>
+</body>
+</html>
