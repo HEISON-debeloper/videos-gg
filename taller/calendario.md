@@ -20,3 +20,4 @@
 | 5 dic 2026 | Boxer CT100: moto sin chispa (bujía, cable, bobina, plato, CDI) — **tanda 2** (ct100/filmb) | largo (vie 18 dic 12:00) + 2 clips + 3 historias | 18 dic; clips 19 y 20 dic 13:00 |
 | 5 dic 2026 | Nitro 151 R: no da marcha con el botón (arranque eléctrico) — **tanda 2** (motor3d/filmm) | largo (lun 21 dic 12:00) + 2 clips + 3 historias | 21 dic; clips 22 y 24 dic 13:00 |
 | 5 dic 2026 | Boxer CT100: qué dice el color del humo — **tanda 2** (ct100/filmh) | largo (lun 28 dic 12:00) + 2 clips + 3 historias | 28 dic; clips 29 y 31 dic 13:00 |
+| 6 dic 2026 | Clip: ¿Tu Boxer es de 100 cc? Cilindrada 99,27 cc (53 × 45 mm, área × carrera) — **tanda 2** (ct100/filmk, sfx2 + musica_tech desde 35 s, −14 LUFS, 29 s, giro a los 2–3 s "No exactamente") | clip + historia | 5 ene 19:00 (historia 5 ene 12:00) |

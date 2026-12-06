@@ -10,7 +10,7 @@
 
 ## Clips cortos (30–55 s)
 - Qué es la relación de compresión (Boxer 9,5:1).
-- Cilindrada: por qué 53 × 45 mm dan 99,27 cc.
+- ~~Cilindrada: por qué 53 × 45 mm dan 99,27 cc.~~ (hecho: ct100/filmk, 5 ene)
 - Para qué sirve el árbol de levas y la cadenilla.
 - Qué hace el pedal de arranque (kickstart) por dentro.
 - Por qué el neutro está entre 1.ª y 2.ª.
