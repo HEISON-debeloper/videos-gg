@@ -65,3 +65,8 @@ Biblioteca de sonidos: taller/sonidos (whoosh, clank, ding, pop, gears, zap, boo
 - Nunca uses ni guardes tokens pegados por el usuario. Solo acceso por add_repo.
 - No borres con rm -rf carpetas del usuario; si un control de seguridad bloquea algo, no lo esquives.
 - Al terminar: actualiza `calendario.md` (fecha, tema, archivo, fecha programada), haz commit/push, y manda al usuario un resumen corto en español con SendUserMessage (qué se creó, cuándo sale, créditos de voz restantes).
+
+## REGLA DE CLIPS (6 dic, por datos de YouTube)
+- **Clips de máximo 30 s.** Los Shorts del canal retienen ~20 s de promedio sin importar la duración: el de 27 s pasó del 100 % visto (se repite) y fue de los mejores; los de 45–50 s quedan en ~45 % visto y YouTube los empuja menos. "Armado del cárter y la caja" (50 s, 5 dic) llevaba ~170 vistas a las 5 h contra ~390 del anterior (39 s) a la misma hora.
+- Cortar siempre en el final de una escena (frase completa), 1–2 escenas por clip, con el gancho/pregunta en los primeros 2 s.
+- Título que nombre la falla o la pregunta (ej. "Moto sin chispa…"), no solo "Armado de…".
