@@ -1,7 +1,7 @@
 # Ideas pendientes (táchalas al usarlas)
 
 ## Videos largos
-- Puesta a tiempo y calibración de válvulas: Nitro vs. Boxer.
+- ~~Calibración de válvulas (Boxer): ¿por qué hace tic tic?~~ (hecho: ct100/filmp, 1 ene). Falta: puesta a tiempo y la versión Nitro.
 - Lubricación: por dónde viaja el aceite (bomba, filtro centrífugo).
 - ~~Sistema eléctrico: magneto, CDI, bobina, regulador.~~ (hecho: ct100/filme)
 - ~~Frenos de tambor de la Boxer: cómo funcionan y cómo se ajustan.~~ (hecho: ct100/filml, 25 dic)
@@ -11,7 +11,7 @@
 ## Clips cortos (30–55 s)
 - ~~Qué es la relación de compresión (Boxer 9,5:1).~~ (hecho: ct100/filmn, 8 ene)
 - ~~Cilindrada: por qué 53 × 45 mm dan 99,27 cc.~~ (hecho: ct100/filmk, 5 ene)
-- Para qué sirve el árbol de levas y la cadenilla.
+- Para qué sirve el árbol de levas y la cadenilla. (ya se mostró dentro de ct100/filmp; si se hace, enfocarlo en otra cosa)
 - Qué hace el pedal de arranque (kickstart) por dentro.
 - Por qué el neutro está entre 1.ª y 2.ª.
 - El carburador PB-16 en 30 segundos.
