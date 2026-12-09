@@ -1,0 +1,111 @@
+{
+ "s00": {
+  "dur": 8.8,
+  "marks": {
+   "x": 3.44,
+   "y": 6.48
+  },
+  "ratio": 1.0,
+  "asr": "Tu boxer hace tic tic tic arriba, en la culata. Casi siempre son las válvulas pidiendo calibración. Mira por qué pasa y cómo se arregla.",
+  "first": 0.08
+ },
+ "s01": {
+  "dur": 9.68,
+  "marks": {
+   "a": 0.0,
+   "b": 5.12,
+   "c": 6.96
+  },
+  "ratio": 1.0,
+  "asr": "Arriba, en la culata, hay dos válvulas, una de admisión y una de escape. Las abre el eje de levas que recibe el giro del cigüeñal por la cadenilla.",
+  "first": 0.0
+ },
+ "s02": {
+  "dur": 10.32,
+  "marks": {
+   "a": 0.08,
+   "b": 2.24,
+   "c": 4.64,
+   "d": 8.0
+  },
+  "ratio": 0.992,
+  "asr": "Cada leva empuja un balancín. El balanzín bascula sobre su pasador y con la otra punta empuja la válvula hacia abajo. Luego el resorte la vuelve a cerrar.",
+  "first": 0.08
+ },
+ "s03": {
+  "dur": 10.4,
+  "marks": {
+   "a": 0.0,
+   "b": 5.36
+  },
+  "ratio": 1.0,
+  "asr": "Entre el balancín y la válvula tiene que quedar un espacio muy pequeño, la holgura. El metal se dilata con el calor, y sin ese espacio la válvula no cerraría bien.",
+  "first": 0.0
+ },
+ "s04": {
+  "dur": 10.48,
+  "marks": {
+   "a": 0.0,
+   "b": 2.72,
+   "c": 7.44
+  },
+  "ratio": 1.0,
+  "asr": "Con los kilómetros esa holgura crece. Entonces el balancín golpea la punta de la válvula cada vez que la abre. Y ese golpe es el tic tic que escuchas.",
+  "first": 0.0
+ },
+ "s05": {
+  "dur": 9.44,
+  "marks": {
+   "a": 0.0,
+   "b": 3.68,
+   "c": 7.52
+  },
+  "ratio": 1.0,
+  "asr": "Si la holgura queda muy apretada, es peor. No suena, pero la válvula no alcanza a sellar. El motor pierde compresión y la de escape se puede quemar.",
+  "first": 0.0
+ },
+ "s06": {
+  "dur": 9.84,
+  "marks": {
+   "a": 0.0,
+   "b": 2.96,
+   "c": 5.52
+  },
+  "ratio": 1.0,
+  "asr": "Para calibrar, el motor tiene que estar frío. Quitas las dos tapas redondas de la culata y pones el pistón arriba en compresión, con las dos válvulas cerradas.",
+  "first": 0.0
+ },
+ "s07": {
+  "dur": 14.08,
+  "marks": {
+   "a": 0.0,
+   "b": 2.96,
+   "c": 7.2,
+   "d": 11.68
+  },
+  "ratio": 0.997,
+  "asr": "Cada balancín trae un tornillo con contratuerca. Aflojas la tuerca, metes la galga de láminas con la medida del manual y giras el tornill hasta que la lámina pase justa, con un roce suave. Aprietas la tuerca y vuelves a medir.",
+  "first": 0.0
+ },
+ "s08": {
+  "dur": 8.64,
+  "marks": {
+   "a": 0.0,
+   "b": 4.0,
+   "c": 5.52
+  },
+  "ratio": 1.0,
+  "asr": "Y si el ruido es más bien un traqueteo, como de cadena suelta, ahí revisa la cadenilla y su tensor, que la mantiene templada sobre las guías.",
+  "first": 0.0
+ },
+ "s09": {
+  "dur": 6.88,
+  "marks": {
+   "a": 0.0,
+   "b": 1.68
+  },
+  "ratio": 1.0,
+  "asr": "Así respira tu boxer. Mírala por dentro en 3D gratis. El enlace está en la descripción.",
+  "first": 0.0
+ }
+}
