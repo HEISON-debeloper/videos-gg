@@ -12,7 +12,7 @@
 - ~~Qué es la relación de compresión (Boxer 9,5:1).~~ (hecho: ct100/filmn, 8 ene)
 - ~~Cilindrada: por qué 53 × 45 mm dan 99,27 cc.~~ (hecho: ct100/filmk, 5 ene)
 - Para qué sirve el árbol de levas y la cadenilla. (ya se mostró dentro de ct100/filmp; si se hace, enfocarlo en otra cosa)
-- Qué hace el pedal de arranque (kickstart) por dentro.
+- ~~Qué hace el pedal de arranque (kickstart) por dentro.~~ (hecho: ct100/filmq, 11 ene)
 - Por qué el neutro está entre 1.ª y 2.ª.
 - El carburador PB-16 en 30 segundos.
 - Cómo absorbe golpes la suspensión trasera.
