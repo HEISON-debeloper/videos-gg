@@ -15,7 +15,7 @@
 - ~~Qué hace el pedal de arranque (kickstart) por dentro.~~ (hecho: ct100/filmq, 11 ene)
 - Por qué el neutro está entre 1.ª y 2.ª.
 - El carburador PB-16 en 30 segundos.
-- Cómo absorbe golpes la suspensión trasera.
+- ~~Cómo absorbe golpes la suspensión trasera.~~ (hecho: ct100/filmr, 12 ene). Falta: la suspensión delantera (telescópica).
 - ~~Piñón 14 vs. 15 dientes: qué cambia.~~ (hecho: clip del kit, 4 ene)
 - Diferencias Nitro 151 vs. Boxer CT100 (cilindrada, caja, primaria).
 
