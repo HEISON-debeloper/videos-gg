@@ -1,0 +1,49 @@
+# Publica solo en Facebook e Instagram los videos de publicar/cola.json cuando llega su hora.
+# Necesita el secreto META_PAGE_TOKEN (token de página de Meta). Nunca lo imprime.
+name: Publicar en Facebook e Instagram
+
+on:
+  schedule:
+    - cron: "*/30 * * * *"   # cada 30 minutos (GitHub a veces se demora unos minutos)
+  workflow_dispatch:
+    inputs:
+      modo:
+        description: "probar = solo revisar el token; publicar = publicar lo pendiente"
+        type: choice
+        options: [probar, publicar]
+        default: probar
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publicar
+  cancel-in-progress: false
+
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          lfs: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests==2.32.3
+      - name: Publicar
+        env:
+          META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
+          GRAPH_VERSION: ${{ vars.GRAPH_VERSION || 'v23.0' }}
+        run: python publicar/publicar.py ${{ github.event.inputs.modo == 'probar' && 'probar' || '' }}
+      - name: Guardar estado de la cola
+        if: always()
+        run: |
+          git config user.name "publicador"
+          git config user.email "publicador@users.noreply.github.com"
+          git add publicar/cola.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Cola: estado de publicaciones"
+            git pull --rebase -q origin main && git push -q origin HEAD:main
+          fi
