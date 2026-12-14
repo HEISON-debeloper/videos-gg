@@ -1,7 +1,7 @@
 # Ideas pendientes (táchalas al usarlas)
 
 ## PRIORIDAD (pedido de Heison, 13 dic)
-- ~~**Moto usada 2022 con 46.000 km: ¿vale la pena? Qué revisar antes de pagar**~~ (hecho: ct100/filmu, 14 dic) — respuesta al primer comentario del canal, de @Or.c1nus. Publicar el 14 dic. En el texto: "Pregunta de @Or.c1nus 🙌". Revisión: arranque en frío y humo, ruidos de motor/cadenilla, clutch que patina, kit de arrastre, llantas, frenos, papeles (SOAT, técnico-mecánica, multas, prenda). Solo datos de fuentes confiables.
+- ~~**Moto usada 2022 con 46.000 km: ¿vale la pena? Qué revisar antes de pagar**~~ (hecho: ct100/filmu, 14 dic; sale el 14 dic a las 17:00 en YouTube y Facebook) — respuesta al primer comentario del canal, de @Or.c1nus. Publicar el 14 dic. En el texto: "Pregunta de @Or.c1nus 🙌". Revisión: arranque en frío y humo, ruidos de motor/cadenilla, clutch que patina, kit de arrastre, llantas, frenos, papeles (SOAT, técnico-mecánica, multas, prenda). Solo datos de fuentes confiables.
 
 ## Videos largos
 - ~~Calibración de válvulas (Boxer): ¿por qué hace tic tic?~~ (hecho: ct100/filmp, 1 ene). Falta: puesta a tiempo y la versión Nitro.
