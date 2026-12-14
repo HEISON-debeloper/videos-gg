@@ -1,0 +1,74 @@
+[
+ {
+  "id": "2026-12-14T19:00-largo-motousada46k",
+  "cuando": "2026-12-14T19:00",
+  "redes": [
+   "youtube",
+   "facebook"
+  ],
+  "tipo": "largo",
+  "video": "https://media.githubusercontent.com/media/HEISON-debeloper/videos-gg/main/publicar/2026-12/2026-12-14_1900_largo.mp4",
+  "titulo": "Moto usada con 46.000 km: ¿vale la pena? Qué revisar antes de pagar",
+  "texto": "Pregunta de @Or.c1nus 🙌 ¿Una moto 2022 con 46.000 km vale la pena? Puede ser buena compra si pasa estas revisiones: arranque en frío y color del humo, ruidos del motor (tic tic, cadenilla o golpe abajo), clutch que patina, kit de arrastre, suspensión, llantas y frenos, y los papeles: SOAT y técnico-mecánica al día, RUNT sin prenda ni limitaciones, SIMIT sin multas, y números de motor y chasis iguales a la tarjeta de propiedad.\n\n🔧 Mira la Boxer por dentro en 3D, gratis: https://heison-debeloper.github.io/boxer-ct100/\n\n⚠️ Modelo didáctico: formas y posiciones aproximadas. Si tienes dudas, lleva la moto a revisar con un mecánico de confianza antes de pagar.\n\n0:00 ¿46.000 km: compro o no?\n0:15 El kilometraje y las facturas\n0:28 Arranque en frío y humo\n0:40 Ruidos del motor\n0:57 Prueba de manejo: el clutch\n1:07 Kit de arrastre\n1:19 Suspensión, llantas y frenos\n1:31 Los papeles\n1:47 Conclusión\n\n#motousada #comprarmoto #mecanicademotos #motos #motoscolombia",
+  "miniatura": "https://raw.githubusercontent.com/HEISON-debeloper/videos-gg/main/miniaturas/miniatura-moto-usada-46000km.jpg"
+ },
+ {
+  "id": "2026-12-14T12:00-historia-motousada46k",
+  "cuando": "2026-12-14T12:00",
+  "redes": [
+   "facebook"
+  ],
+  "tipo": "historia",
+  "video": "https://media.githubusercontent.com/media/HEISON-debeloper/videos-gg/main/publicar/2026-12/2026-12-14_1200_historia.mp4",
+  "titulo": "Historia",
+  "texto": ""
+ },
+ {
+  "id": "2027-01-14T19:00-corto-ruidosmotor",
+  "cuando": "2027-01-14T19:00",
+  "redes": [
+   "youtube",
+   "facebook",
+   "instagram"
+  ],
+  "tipo": "corto",
+  "video": "https://media.githubusercontent.com/media/HEISON-debeloper/videos-gg/main/publicar/2027-01/2027-01-14_1900_clip.mp4",
+  "titulo": "¿Qué es ese ruido en tu moto? Tic tic, traqueteo o golpe #shorts",
+  "texto": "¿Qué es ese ruido en tu moto? 🔧 Tic tic arriba: casi siempre holgura de válvulas, se calibra. Traqueteo de cadena: cadenilla o tensor. Golpe seco desde abajo: mala señal, puede ser la biela. Y si sube de vueltas pero no avanza: clutch patinando.\nMira la Boxer por dentro en 3D, gratis 👉 heison-debeloper.github.io/boxer-ct100 (link en el perfil)\nVideo completo en YouTube: El taller de H\n\n#motousada #ruidomotor #mecanicademotos #motos #boxerct100"
+ },
+ {
+  "id": "2027-01-14T12:00-historia-ruidosmotor",
+  "cuando": "2027-01-14T12:00",
+  "redes": [
+   "facebook"
+  ],
+  "tipo": "historia",
+  "video": "https://media.githubusercontent.com/media/HEISON-debeloper/videos-gg/main/publicar/2027-01/2027-01-14_1200_historia.mp4",
+  "titulo": "Historia",
+  "texto": ""
+ },
+ {
+  "id": "2027-01-15T19:00-corto-kitsuspension",
+  "cuando": "2027-01-15T19:00",
+  "redes": [
+   "youtube",
+   "facebook",
+   "instagram"
+  ],
+  "tipo": "corto",
+  "video": "https://media.githubusercontent.com/media/HEISON-debeloper/videos-gg/main/publicar/2027-01/2027-01-15_1900_clip.mp4",
+  "titulo": "¿Kit de arrastre gastado? Revisa esto en una moto usada #shorts",
+  "texto": "¿Kit de arrastre gastado? 🔧 Dientes del sprocket afilados como ganchos, o cadena que se despega del sprocket cuando la jalas hacia atrás: hay que cambiar el kit. Y revisa que las barras no suden aceite, que atrás no rebote, las llantas y los frenos.\nMira la Boxer por dentro en 3D, gratis 👉 heison-debeloper.github.io/boxer-ct100 (link en el perfil)\nVideo completo en YouTube: El taller de H\n\n#kitdearrastre #motousada #mecanicademotos #motos #boxerct100"
+ },
+ {
+  "id": "2027-01-15T12:00-historia-kitsuspension",
+  "cuando": "2027-01-15T12:00",
+  "redes": [
+   "facebook"
+  ],
+  "tipo": "historia",
+  "video": "https://media.githubusercontent.com/media/HEISON-debeloper/videos-gg/main/publicar/2027-01/2027-01-15_1200_historia.mp4",
+  "titulo": "Historia",
+  "texto": ""
+ }
+]
