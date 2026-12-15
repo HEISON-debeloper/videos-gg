@@ -16,7 +16,7 @@
 - ~~Cilindrada: por qué 53 × 45 mm dan 99,27 cc.~~ (hecho: ct100/filmk, 5 ene)
 - Para qué sirve el árbol de levas y la cadenilla. (ya se mostró dentro de ct100/filmp; si se hace, enfocarlo en otra cosa)
 - ~~Qué hace el pedal de arranque (kickstart) por dentro.~~ (hecho: ct100/filmq, 11 ene)
-- Por qué el neutro está entre 1.ª y 2.ª.
+- ~~Por qué el neutro está entre 1.ª y 2.ª.~~ (hecho: motor3d/filmn, 16 ene)
 - El carburador PB-16 en 30 segundos.
 - ~~Cómo absorbe golpes la suspensión trasera.~~ (hecho: ct100/filmr, 12 ene). ~~Falta: la suspensión delantera (telescópica).~~ (hecho: ct100/filmt, 13 ene)
 - ~~Piñón 14 vs. 15 dientes: qué cambia.~~ (hecho: clip del kit, 4 ene)
