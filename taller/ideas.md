@@ -11,6 +11,8 @@
 - ~~Kit de arrastre: piñón, cadena y corona; relación final.~~ (hecho: ct100/filmg)
 - Próxima moto (necesita aprobación del usuario antes de modelar): AKT NKD 125.
 
+- ~~Batería descargada: batería, regulador o plato de bobinas (multímetro).~~ (hecho: ct100/filmv, 4 ene)
+
 ## Clips cortos (30–55 s)
 - ~~Qué es la relación de compresión (Boxer 9,5:1).~~ (hecho: ct100/filmn, 8 ene)
 - ~~Cilindrada: por qué 53 × 45 mm dan 99,27 cc.~~ (hecho: ct100/filmk, 5 ene)
