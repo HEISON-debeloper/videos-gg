@@ -1,0 +1,52 @@
+/* extra.js: carburador de cortina en corte (didáctico, formas aproximadas): cuerpo, cuba, cortina, aguja, boquerel de alta y de baja, flota. */
+(function () {
+  const M = window.M3D, g = M.G, T = g.T, { merge, mesh, tr, cyl, box, lathe, sphere, spring, eX, shp, rrectPts } = g;
+  const mk = (n, o) => { M.mats[n] = new T.MeshStandardMaterial(o); M.mats[n].name = n; };
+  mk('cvCuerpo', { color: 0x9ba3ad, metalness: 0.35, roughness: 0.6 });
+  mk('cvCorte', { color: 0x2f5688, metalness: 0.05, roughness: 0.6 });
+  mk('cvCortina', { color: 0xd5dae0, metalness: 0.55, roughness: 0.35 });
+  mk('cvAguja', { color: 0xf2f4f6, metalness: 0.3, roughness: 0.3 });
+  mk('cvLaton', { side: T.DoubleSide, color: 0xc98a2c, metalness: 0.45, roughness: 0.4 });
+  mk('cvBaja', { side: T.DoubleSide, color: 0xe8560f, metalness: 0.3, roughness: 0.4 });
+  mk('cvFlota', { color: 0xf0ead8, metalness: 0, roughness: 0.6 });
+  mk('cvGas', { color: 0xff8a00, emissive: 0x5a2600, metalness: 0, roughness: 0.4, transparent: true, opacity: 0.5, depthWrite: false });
+  mk('cvMugre', { color: 0x2b1a0e, metalness: 0, roughness: 0.95 });
+  mk('cvBroca', { color: 0xaab2bb, metalness: 0.7, roughness: 0.3 });
+  mk('cvRojo', { color: 0xb00c04, metalness: 0, roughness: 0.8, emissive: 0x8a0600 });
+  const e = M.E(150, -60), C = M.CARB = { y: e.y + 7, z: e.z - 46 };
+  const P = (pts) => shp(pts.map((p) => [p[0] + C.z, p[1] + C.y]));
+  const ext = (pts, x0, x1) => eX(P(pts), x0, x1);
+  const rect = (z0, z1, y0, y1) => [[z0, y0], [z1, y0], [z1, y1], [z0, y1]];
+  const at = (q, z, y, x) => tr(q, x || 0, C.y + y, C.z + z);
+  const half = (pts, z, seg) => at(lathe(pts, seg || 24, Math.PI, Math.PI), z, 0); /* media pieza, abierta hacia la cámara */
+  const A = (id, n, build) => M.add({ id, n, ref: '', fig: 0, sys: 'adm', bike: true, ex: [0, 0, 0], build });
+  const cara = (z, ri, ro, y0, y1) => [ext(rect(z - ro, z - ri, y0, y1), -0.3, 0.15), ext(rect(z + ri, z + ro, y0, y1), -0.3, 0.15)];
+  /* cuerpo: pared del fondo + piezas cortadas con las cavidades */
+  const TOPL = [[-44, 10], [-24, 8.4], [-10.6, 8.4], [-10.6, 52], [-14.5, 52], [-14.5, 15], [-44, 15]], TOPR = TOPL.map((p) => [-p[0], p[1]]).reverse();
+  const FL = [[-44, -15], [-3.3, -15], [-3.3, -8], [-14, -8], [-24, -8.4], [-44, -10]], FM = [[3.3, -15], [12.5, -15], [12.5, -8], [3.3, -8]], FR = [[15.5, -15], [44, -15], [44, -10], [24, -8.4], [15.5, -8]];
+  const BODY = [TOPL, TOPR, FL, FM, FR];
+  const CUBA = [rect(-27, -23.5, -54, -15.6), rect(23.5, 27, -54, -15.6), rect(-23.5, 23.5, -54, -50.5)];
+  A('cv_cuerpo', 'Cuerpo del carburador', () => [
+    mesh(merge(ext(rect(-44, 44, -15, 15), -17, -13), ext(rect(-14.5, 14.5, 15, 52), -17, -13), BODY.map((b) => ext(b, -13, 0))), 'cvCuerpo'),
+    mesh(merge(BODY.map((b) => ext(b, 0, 0.7))), 'cvCorte'),
+    mesh(merge(ext(rect(-17, 17, 52, 57), -17, 0), at(cyl(3, 16, 18), 0, 57, -4)), 'castDark')
+  ]);
+  A('cv_cuba', 'Cuba', () => [
+    mesh(merge(ext(rect(-27, 27, -54, -15.6), -17, -13), CUBA.map((b) => ext(b, -13, 0))), 'cvCuerpo'),
+    mesh(merge(CUBA.map((b) => ext(b, 0, 0.7))), 'cvCorte')
+  ]);
+  A('cv_cortina', 'Cortina', () => mesh(merge(ext([[-10, 0.5], [-3, -6.6], [-2, -6.6], [-2, 30], [-10, 30]], -10, -0.6), ext([[2, -6.6], [10, -6.6], [10, 30], [2, 30]], -10, -0.6), ext(rect(-2, 2, -6.6, 6), -10, -2.4)), 'cvCortina'));
+  A('cv_resorte', 'Resorte', () => mesh(at(spring(6, 0.8, 5, 21), 0, 30.5, -5), 'dark'));
+  A('cv_aguja', 'Aguja', () => mesh(merge(at(cyl(0.5, 30, 14, 1.5), 0, -37, -0.4), at(cyl(1.5, 30, 14), 0, -7, -0.4)), 'cvAguja'));
+  A('cv_alta', 'Boquerel de alta y tubo', () => mesh(merge(half([[2.2, -36], [3.2, -36], [3.2, -8], [2.2, -8], [2.2, -36]], 0), half([[1.1, -43], [4.4, -43], [4.4, -36], [1.1, -36], [1.1, -43]], 0), cara(0, 2.2, 3.2, -36, -8), cara(0, 1.1, 4.4, -43, -36)), 'cvLaton'));
+  A('cv_baja', 'Boquerel de baja', () => mesh(merge(half([[1.2, -31], [2.9, -31], [2.9, -13], [1.2, -13], [1.2, -31]], 14), half([[1.2, -36], [4.2, -36], [4.2, -31], [1.2, -31], [1.2, -36]], 14), cara(14, 1.2, 2.9, -31, -13), cara(14, 1.2, 4.2, -36, -31)), 'cvBaja'));
+  A('cv_flota', 'Flota', () => mesh(ext(rrectPts(-20, -33, -8, -20, 3, 4), -12, -1.5), 'cvFlota'));
+  A('cv_gas', 'Gasolina', () => mesh(ext(rect(-23.4, 23.4, -50.4, -25), -12.9, -0.4), 'cvGas'));
+  A('cv_mugre', 'Mugre', () => mesh(merge([[0, -33, 1.5], [0.5, -31, 1.4], [-0.5, -29, 1.5], [0.4, -27.2, 1.4], [-0.3, -25.4, 1.3], [1.4, -35.2, 1.3], [-1.5, -35.6, 1.2]].map((q) => at(sphere(q[2], 10, 8), 14 + q[0], q[1], -0.2))), 'cvMugre'));
+  const X = (a) => { const b = box(1.4, 26, 3.4); b.rotateX(a); return at(b, 14, -44, 7); };
+  A('cv_broca', 'Broca', () => {
+    const c = new T.CatmullRomCurve3(Array.from({ length: 60 }, (_, i) => new T.Vector3(1.5 * Math.cos(i * 0.55), i * 0.42, 1.5 * Math.sin(i * 0.55))));
+    return mesh(merge(at(cyl(1.5, 25, 14), 14, -64, 1.5), at(cyl(1.5, 3, 14, 0.2), 14, -39, 1.5), at(g.raw(new T.TubeGeometry(c, 160, 0.75, 8, false)), 14, -64, 1.5), at(cyl(3.4, 14, 18), 14, -78, 1.5)), 'cvBroca');
+  });
+  A('cv_equis', 'No', () => mesh(merge(X(Math.PI / 4), X(-Math.PI / 4)), 'cvRojo'));
+})();
