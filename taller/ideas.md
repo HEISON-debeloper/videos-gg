@@ -19,7 +19,7 @@
 - Para qué sirve el árbol de levas y la cadenilla. (ya se mostró dentro de ct100/filmp; si se hace, enfocarlo en otra cosa)
 - ~~Qué hace el pedal de arranque (kickstart) por dentro.~~ (hecho: ct100/filmq, 11 ene)
 - ~~Por qué el neutro está entre 1.ª y 2.ª.~~ (hecho: motor3d/filmn, 16 ene)
-- ~~El carburador PB-16 en 30 segundos.~~ (hecho: ct100/filmw, "se apaga en mínima", 20 ene). ~~Falta: nivel de la flota / carburador que bota gasolina~~ (hecho: ct100/filmx, 21 ene). ~~Falta: tornillo de mezcla/mínima y entradas de aire~~ (hecho: ct100/filmy, largo 6 ene + clips 22–24 ene; el corte 3D con tornillos, caucho, filtro y bujías está en filmy/extra.js). Falta: lectura de bujía a fondo / ahogador (choke).
+- ~~El carburador PB-16 en 30 segundos.~~ (hecho: ct100/filmw, "se apaga en mínima", 20 ene). ~~Falta: nivel de la flota / carburador que bota gasolina~~ (hecho: ct100/filmx, 21 ene). ~~Falta: tornillo de mezcla/mínima y entradas de aire~~ (hecho: ct100/filmy, largo 6 ene + clips 22–24 ene; el corte 3D con tornillos, caucho, filtro y bujías está en filmy/extra.js). ~~Ahogador (choke)~~ (hecho: ct100/filmz, "no prende en frío", 25 ene). Falta: lectura de bujía a fondo.
 - ~~Cómo absorbe golpes la suspensión trasera.~~ (hecho: ct100/filmr, 12 ene). ~~Falta: la suspensión delantera (telescópica).~~ (hecho: ct100/filmt, 13 ene)
 - ~~Piñón 14 vs. 15 dientes: qué cambia.~~ (hecho: clip del kit, 4 ene)
 - Diferencias Nitro 151 vs. Boxer CT100 (cilindrada, caja, primaria).
