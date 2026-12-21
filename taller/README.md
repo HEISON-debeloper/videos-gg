@@ -14,7 +14,7 @@ Idioma: español. Calidad máxima: render crf 18, 1080p. Nada de bajar calidad.
 - No dupliques temas que ya estén en `calendario.md`.
 
 ## Voz (ElevenLabs)
-- Voz HEISON VOZ (voz clonada de Heison, la del dueño del canal) `gQtf7pRRLRMlJ6QwQrwb` — SIEMPRE esta, nunca MATIUS ni otra, modelo `eleven_v4`, generations_count 1, flow `62ZOIk1OFGK5OQSMtpdl`.
+- Voz "HEISON" (clon nuevo de Heison, regrabado el 20 dic 2026) `istlYl68mIvJzpSwibxZ` — SIEMPRE esta; ya no la vieja, ni MATIUS ni otra. Modelo `eleven_v4`, generations_count 1, un flow nuevo por video.
 - Antes de generar, revisa `account_get_usage`. Si quedan < 1 500 caracteres: NO generes voz; avisa al usuario y termina.
 - Nunca repitas una generación para "reintentar" (cobra doble).
 
@@ -33,6 +33,8 @@ Lleva en `calendario.md` la tanda de cada video. Cada semana (lunes) sube a la s
   - GANCHO en vez de intro (decidido con datos de vidIQ, 5 dic: los videos largos pierden el 76 % del público en el primer 10 %; NO poner intro de logo): `bash taller/gancho/gancho.sh video.mp4 <seg_del_momento_más_llamativo> "¿Pregunta gancho corta?" final.mp4` — abre con 4 s del mejor momento del mismo video, recortado y con zoom, pregunta grande arriba, golpe de sonido. Capítulos +4 s. La narración debe arrancar con la respuesta prometida en los primeros 10 s (nada de "hola, hoy vamos a ver…").
 - **Tanda 3 (desde 14 dic) — gancho cinematográfico:** primeros 3–5 s de cada video largo con una toma de apertura generada en ElevenLabs (creative_generate_video, ~5 s, motor/moto genérica sin marcas ni logos, que no muestre datos técnicos falsos) + pregunta gancho en pantalla ("¿Sabes por qué…?"). Pide estimate_only antes; máx. 1 toma por video. Costos medidos (14 dic): bytedance-seedance-v2.5 ≈ 14 000 créditos (NO), kling-2.5-turbo ≈ 2 100, **veo-3.1-lite-generate-001 ≈ 1 200 reales (usar este)**, 8 s 720p. Montaje: `bash taller/gancho/gancho3.sh toma.mp4 0 4.5 "¿Pregunta?" largo.mp4 final.mp4`. En clips: `Q='¿Pregunta con *palabra* resaltada?' node tools/clip.mjs t0 t1 salida.mp4` (pregunta grande los primeros 3 s). Subtítulos de clips palabra por palabra resaltada (estilo karaoke).
 - **Tanda 4 (desde 21 dic) — gráficos de datos:** rótulos animados con cifras (relaciones de caja, rpm, voltajes) como barras/contadores; cámara lenta en el momento clave (chispa, cambio de marcha); pantalla final de 8 s con "Suscríbete" y espacio para las pantallas finales de YouTube.
+  - Ya hecho en `ct100/filmaa` (21 dic): `dat(t0, t1, título, filas, fuente)` en film.js = tarjeta con barras y contadores; `slow.push([t0, t1])` = cámara lenta con aviso; `?hk=1` = toma limpia y centrada para el gancho (`HK=1 node tools/clip.mjs t0 t1 salida.mp4`); cierre de 8 s con espacio libre. NO pongas "Suscríbete": lo agrega el robot.
+  - La toma de apertura con IA solo sirve si lo que muestra es mecánicamente cierto (la del 21 dic botaba un chorro por la culata y no se usó). Si dudas, usa la toma `hk` del propio 3D: es gratis y exacta.
 - **Tanda 5 (desde 28 dic):** revisa qué videos tuvieron más vistas/retención en Metricool (getAnalyticsDataByMetrics) y aplica lo que mejor funcionó (duración, tipo de gancho, horario). Propón al usuario la siguiente mejora.
 Biblioteca de sonidos: taller/sonidos (whoosh, clank, ding, pop, gears, zap, boom, riser, slide, ratchet, musica_tech, musica_taller). Si falta un sonido, genéralo UNA vez con ElevenLabs (node_type sfx, eleven_text_to_sound_v3, ~17 créditos) y guárdalo ahí.
 

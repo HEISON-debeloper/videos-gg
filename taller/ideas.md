@@ -13,6 +13,10 @@
 
 - ~~Batería descargada: batería, regulador o plato de bobinas (multímetro).~~ (hecho: ct100/filmv, 4 ene)
 
+- ~~¿Carburador o inyección?~~ (hecho: ct100/filmaa, 8 ene; el sistema de inyección en 3D está en filmaa/extra.js)
+- Fórmula "X o Y" pendientes: bujía normal o de iridio · llanta original o más ancha · kit de arrastre original o genérico · cadena con o sin retenes · aceite mineral o sintético.
+- Con el 3D de inyección: "se acelera sola y se apaga al frenar" (sensor/mariposa sucia), "la bomba no suena al abrir el switch", "luz de inyección encendida".
+
 ## Clips cortos (30–55 s)
 - ~~Qué es la relación de compresión (Boxer 9,5:1).~~ (hecho: ct100/filmn, 8 ene)
 - ~~Cilindrada: por qué 53 × 45 mm dan 99,27 cc.~~ (hecho: ct100/filmk, 5 ene)
