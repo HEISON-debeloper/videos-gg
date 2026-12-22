@@ -27,6 +27,7 @@
 - ~~Cómo absorbe golpes la suspensión trasera.~~ (hecho: ct100/filmr, 12 ene). ~~Falta: la suspensión delantera (telescópica).~~ (hecho: ct100/filmt, 13 ene)
 - ~~Piñón 14 vs. 15 dientes: qué cambia.~~ (hecho: clip del kit, 4 ene)
 - Diferencias Nitro 151 vs. Boxer CT100 (cilindrada, caja, primaria).
+- ~~Cadena muy templada: el error que acaba el kit~~ (hecho: ct100/filmab, 27 ene). Pendientes de fallas con alta demanda en el nicho: frenar solo con el de atrás / el de adelante (frenos), moto que pierde fuerza, se recalienta.
 
 - Nota: el sprocket trasero es de 47 dientes según el catálogo Auteco y 43 según la ficha internacional de Bajaj; no decir el número en voz sin confirmarlo.
 
