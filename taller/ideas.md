@@ -14,7 +14,8 @@
 - ~~Batería descargada: batería, regulador o plato de bobinas (multímetro).~~ (hecho: ct100/filmv, 4 ene)
 
 - ~~¿Carburador o inyección?~~ (hecho: ct100/filmaa, 8 ene; el sistema de inyección en 3D está en filmaa/extra.js)
-- Fórmula "X o Y" pendientes: bujía normal o de iridio · llanta original o más ancha · kit de arrastre original o genérico · cadena con o sin retenes · aceite mineral o sintético.
+- Fórmula "X o Y" pendientes: bujía normal o de iridio · llanta original o más ancha · kit de arrastre original o genérico · cadena con o sin retenes · ~~aceite mineral o sintético~~ (hecho: ct100/filmac, 11 ene; las celdas de aceite en corte están en filmac/extra2.js).
+- Modelo nuevo (análisis 22 dic): "Mi moto NO DA MARCHA con el botón: ¿eléctrico o mecánico?" ya suma 11,9 vistas/día (más que el del piñón): los largos de FALLA con dos causas posibles también funcionan.
 - Con el 3D de inyección: "se acelera sola y se apaga al frenar" (sensor/mariposa sucia), "la bomba no suena al abrir el switch", "luz de inyección encendida".
 
 ## Clips cortos (30–55 s)
