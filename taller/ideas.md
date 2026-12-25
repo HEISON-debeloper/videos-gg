@@ -15,6 +15,7 @@
 
 - ~~¿Carburador o inyección?~~ (hecho: ct100/filmaa, 8 ene; el sistema de inyección en 3D está en filmaa/extra.js)
 - Fórmula "X o Y" pendientes: bujía normal o de iridio · llanta original o más ancha · kit de arrastre original o genérico · cadena con o sin retenes · ~~aceite mineral o sintético~~ (hecho: ct100/filmac, 11 ene; las celdas de aceite en corte están en filmac/extra2.js).
+- Análisis 24 dic: "Mi moto NO DA MARCHA con el botón: ¿eléctrico o mecánico?" ya es el largo que más suma por día (14,3/día, más que el del piñón 10,3/día): usar también "falla con dos causas" como modelo de largo.
 - Modelo nuevo (análisis 22 dic): "Mi moto NO DA MARCHA con el botón: ¿eléctrico o mecánico?" ya suma 11,9 vistas/día (más que el del piñón): los largos de FALLA con dos causas posibles también funcionan.
 - Con el 3D de inyección: "se acelera sola y se apaga al frenar" (sensor/mariposa sucia), "la bomba no suena al abrir el switch", "luz de inyección encendida".
 
@@ -28,7 +29,7 @@
 - ~~Cómo absorbe golpes la suspensión trasera.~~ (hecho: ct100/filmr, 12 ene). ~~Falta: la suspensión delantera (telescópica).~~ (hecho: ct100/filmt, 13 ene)
 - ~~Piñón 14 vs. 15 dientes: qué cambia.~~ (hecho: clip del kit, 4 ene)
 - Diferencias Nitro 151 vs. Boxer CT100 (cilindrada, caja, primaria).
-- ~~Cadena muy templada: el error que acaba el kit~~ (hecho: ct100/filmab, 27 ene). Pendientes de fallas con alta demanda en el nicho: ~~frenar solo con el de atrás~~ (hecho: ct100/filmad, 30 dic; la moto que frena y se clava de nariz está en filmad/film.js), moto que pierde fuerza, se recalienta.
+- ~~Cadena muy templada: el error que acaba el kit~~ (hecho: ct100/filmab, 27 ene). Pendientes de fallas con alta demanda en el nicho: ~~frenar solo con el de atrás~~ (hecho: ct100/filmad, 30 dic; la moto que frena y se clava de nariz está en filmad/film.js), ~~moto que pierde fuerza~~ (hecho: filtro de aire tapado, ct100/filmae, 30 ene), se recalienta.
 
 - Nota: el sprocket trasero es de 47 dientes según el catálogo Auteco y 43 según la ficha internacional de Bajaj; no decir el número en voz sin confirmarlo.
 
