@@ -14,13 +14,14 @@
 - ~~Batería descargada: batería, regulador o plato de bobinas (multímetro).~~ (hecho: ct100/filmv, 4 ene)
 
 - ~~¿Carburador o inyección?~~ (hecho: ct100/filmaa, 8 ene; el sistema de inyección en 3D está en filmaa/extra.js)
-- Fórmula "X o Y" pendientes: ~~freno de tambor o de disco~~ (hecho: ct100/filmah, 15 ene; tambor y disco en corte dentro de filmah/film.js) · bujía normal o de iridio · llanta original o más ancha · kit de arrastre original o genérico · ~~cadena con o sin retenes~~ (hecho: ct100/filmaf, 13 ene; el eslabón en corte está en filmaf/film.js) · ~~aceite mineral o sintético~~ (hecho: ct100/filmac, 11 ene; las celdas de aceite en corte están en filmac/extra2.js).
+- Fórmula "X o Y" pendientes: ~~freno de tambor o de disco~~ (hecho: ct100/filmah, 15 ene; tambor y disco en corte dentro de filmah/film.js) · ~~bujía normal o de iridio~~ (hecho: ct100/filmaj, 18 ene; las dos bujías en corte con chispa y desgaste están en filmaj/film.js) · llanta original o más ancha · kit de arrastre original o genérico · ~~cadena con o sin retenes~~ (hecho: ct100/filmaf, 13 ene; el eslabón en corte está en filmaf/film.js) · ~~aceite mineral o sintético~~ (hecho: ct100/filmac, 11 ene; las celdas de aceite en corte están en filmac/extra2.js).
 - Análisis 24 dic: "Mi moto NO DA MARCHA con el botón: ¿eléctrico o mecánico?" ya es el largo que más suma por día (14,3/día, más que el del piñón 10,3/día): usar también "falla con dos causas" como modelo de largo.
 - Modelo nuevo (análisis 22 dic): "Mi moto NO DA MARCHA con el botón: ¿eléctrico o mecánico?" ya suma 11,9 vistas/día (más que el del piñón): los largos de FALLA con dos causas posibles también funcionan.
 - Con el 3D de inyección: "se acelera sola y se apaga al frenar" (sensor/mariposa sucia), "la bomba no suena al abrir el switch", "luz de inyección encendida".
 
 - Análisis 28 dic: "Así funciona por dentro el motor de una moto | Boxer CT100 en 3D" es ahora el largo que más suma por día (49,7/día, más que el del piñón 12,3/día): los explicativos "así funciona por dentro" de una pieza que todos tienen también los encuentran buscando. Usarlo como segundo modelo (p. ej. "Así funciona por dentro el carburador / el clutch / la caja").
 
+- Análisis 30 dic: el largo del freno de tambor («¿Tu moto NO FRENA bien?») ya es el que más suma por día (34/día, por encima de «Así funciona por dentro el motor» 26,7/día): falla + pieza explicada en 3D es el modelo más fuerte ahora. «Humo AZUL, NEGRO o BLANCO» arrancó con 19,3/día.
 - Análisis 29 dic: el largo del freno de tambor ("¿Tu moto NO FRENA bien?") ya suma 29,7 vistas/día, segundo después de "Así funciona por dentro el motor" (46,7/día): confirma los explicativos de una pieza que todos tienen + falla.
 
 ## Clips cortos (30–55 s)
