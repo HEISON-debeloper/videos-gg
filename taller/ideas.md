@@ -26,6 +26,8 @@
 
 - Análisis 31 dic: el largo del freno de tambor sigue primero (31/día) y «Humo AZUL, NEGRO o BLANCO» va en 12,7/día; el Short más visto a 48 h es el del clutch de la Boxer (1.165).
 
+- Análisis 1 ene (datos del 31 dic): el freno de tambor sigue primero entre los largos (13,3/día); «Piñón 14 o 15» volvió a subir (16,3/día, 281 en total) y «Humo AZUL, NEGRO o BLANCO» suma 15/día con solo 35 vistas: el de humo también es modelo (falla con 3 opciones + pieza en 3D).
+
 ## Clips cortos (30–55 s)
 - ~~Qué es la relación de compresión (Boxer 9,5:1).~~ (hecho: ct100/filmn, 8 ene)
 - ~~Cilindrada: por qué 53 × 45 mm dan 99,27 cc.~~ (hecho: ct100/filmk, 5 ene)
@@ -36,7 +38,7 @@
 - ~~Cómo absorbe golpes la suspensión trasera.~~ (hecho: ct100/filmr, 12 ene). ~~Falta: la suspensión delantera (telescópica).~~ (hecho: ct100/filmt, 13 ene)
 - ~~Piñón 14 vs. 15 dientes: qué cambia.~~ (hecho: clip del kit, 4 ene)
 - Diferencias Nitro 151 vs. Boxer CT100 (cilindrada, caja, primaria).
-- ~~Cadena muy templada: el error que acaba el kit~~ (hecho: ct100/filmab, 27 ene). Pendientes de fallas con alta demanda en el nicho: ~~frenar solo con el de atrás~~ (hecho: ct100/filmad, 30 dic; la moto que frena y se clava de nariz está en filmad/film.js), ~~moto que pierde fuerza~~ (hecho: filtro de aire tapado, ct100/filmae, 30 ene), ~~se recalienta~~ (hecho: aceite y aletas, ct100/filmai, 5 feb). ~~Acelerar apenas prende (aceite que no ha subido)~~ (hecho: ct100/filmag, 2 feb). ~~Clutch que patina~~ (hecho: ct100/filmak, 8 feb; el paquete de discos que se abre y el medidor Motor/Rueda están en filmak/film.js). Pendientes: llave de gasolina ON/OFF/RES (muy pedida en el nicho), lectura de bujía.
+- ~~Cadena muy templada: el error que acaba el kit~~ (hecho: ct100/filmab, 27 ene). Pendientes de fallas con alta demanda en el nicho: ~~frenar solo con el de atrás~~ (hecho: ct100/filmad, 30 dic; la moto que frena y se clava de nariz está en filmad/film.js), ~~moto que pierde fuerza~~ (hecho: filtro de aire tapado, ct100/filmae, 30 ene), ~~se recalienta~~ (hecho: aceite y aletas, ct100/filmai, 5 feb). ~~Acelerar apenas prende (aceite que no ha subido)~~ (hecho: ct100/filmag, 2 feb). ~~Clutch que patina~~ (hecho: ct100/filmak, 8 feb; el paquete de discos que se abre y el medidor Motor/Rueda están en filmak/film.js). ~~Llave de gasolina ON/OFF/RES~~ (hecho: ct100/filmal, 9 feb; tanque en corte, llave con tubo alto/bajito y rotor en filmal/extra.js). Pendientes: lectura de bujía; «así dañas tu moto cada vez que la guardas» (muy pedido en el nicho).
 
 - Nota: el sprocket trasero es de 47 dientes según el catálogo Auteco y 43 según la ficha internacional de Bajaj; no decir el número en voz sin confirmarlo.
 
