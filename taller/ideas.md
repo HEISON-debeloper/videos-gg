@@ -14,7 +14,7 @@
 - ~~Batería descargada: batería, regulador o plato de bobinas (multímetro).~~ (hecho: ct100/filmv, 4 ene)
 
 - ~~¿Carburador o inyección?~~ (hecho: ct100/filmaa, 8 ene; el sistema de inyección en 3D está en filmaa/extra.js)
-- Fórmula "X o Y" pendientes: ~~freno de tambor o de disco~~ (hecho: ct100/filmah, 15 ene; tambor y disco en corte dentro de filmah/film.js) · ~~bujía normal o de iridio~~ (hecho: ct100/filmaj, 18 ene; las dos bujías en corte con chispa y desgaste están en filmaj/film.js) · llanta original o más ancha · kit de arrastre original o genérico · ~~cadena con o sin retenes~~ (hecho: ct100/filmaf, 13 ene; el eslabón en corte está en filmaf/film.js) · ~~aceite mineral o sintético~~ (hecho: ct100/filmac, 11 ene; las celdas de aceite en corte están en filmac/extra2.js).
+- Fórmula "X o Y" pendientes: ~~freno de tambor o de disco~~ (hecho: ct100/filmah, 15 ene; tambor y disco en corte dentro de filmah/film.js) · ~~bujía normal o de iridio~~ (hecho: ct100/filmaj, 18 ene; las dos bujías en corte con chispa y desgaste están en filmaj/film.js) · ~~llanta original o más ancha~~ (hecho: ct100/filmam, 20 ene; la media rueda en corte con huella, charco y rin angosto está en filmam/film.js) · kit de arrastre original o genérico · ~~cadena con o sin retenes~~ (hecho: ct100/filmaf, 13 ene; el eslabón en corte está en filmaf/film.js) · ~~aceite mineral o sintético~~ (hecho: ct100/filmac, 11 ene; las celdas de aceite en corte están en filmac/extra2.js).
 - Análisis 24 dic: "Mi moto NO DA MARCHA con el botón: ¿eléctrico o mecánico?" ya es el largo que más suma por día (14,3/día, más que el del piñón 10,3/día): usar también "falla con dos causas" como modelo de largo.
 - Modelo nuevo (análisis 22 dic): "Mi moto NO DA MARCHA con el botón: ¿eléctrico o mecánico?" ya suma 11,9 vistas/día (más que el del piñón): los largos de FALLA con dos causas posibles también funcionan.
 - Con el 3D de inyección: "se acelera sola y se apaga al frenar" (sensor/mariposa sucia), "la bomba no suena al abrir el switch", "luz de inyección encendida".
@@ -26,6 +26,7 @@
 
 - Análisis 31 dic: el largo del freno de tambor sigue primero (31/día) y «Humo AZUL, NEGRO o BLANCO» va en 12,7/día; el Short más visto a 48 h es el del clutch de la Boxer (1.165).
 
+- Análisis 2 ene (datos del 1 ene): «Piñón 14 o 15» vuelve a ser el largo que más suma (16,7/día, 290 en total) y «Humo AZUL, NEGRO o BLANCO» va segundo (11,3/día): fórmula X o Y y falla con varias opciones siguen siendo los modelos.
 - Análisis 1 ene (datos del 31 dic): el freno de tambor sigue primero entre los largos (13,3/día); «Piñón 14 o 15» volvió a subir (16,3/día, 281 en total) y «Humo AZUL, NEGRO o BLANCO» suma 15/día con solo 35 vistas: el de humo también es modelo (falla con 3 opciones + pieza en 3D).
 
 ## Clips cortos (30–55 s)
